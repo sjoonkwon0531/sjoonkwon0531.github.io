@@ -69,3 +69,31 @@
 
 *검색 완료일: 2026-02-19*  
 *주의: 일부 항목들은 검색 결과에서 발견되지 않았으나, 실제로는 존재할 수 있습니다.*
+---
+
+## 2026-12-02 갱신 (세션: 사이트 미디어 컴필레이션)
+
+### 신규 검증·사이트 반영 완료
+- 언더스탠딩: Q6TMoAGXLcc (1부 GPU 26만장, 2025-12-18), MqC5lTdsnPQ (2부 한국형 AI, 2025-12-18), j-ejewAosGk (중국 HBM, 2026-05-29)
+- 최종현학술원: dSnXNkrHDh0 (과학혁신 특별강연 차세대 반도체, 2023-04)
+- 보다 BODA 추가: pvno8CVqcdk (2026-07-03), 16utVc0yExQ (2026-07-10)
+- 정형돈의 제목없음TV: 4hqnMnj7ChY (통합본, 2026-10-21), hlXXO97_NsI (2부, 2026-09-11) — 1부 URL 미확정
+- SBS 교양이를 부탁해: WRPSnRZ0rcw, ucPfJWDCdpE, 6Q9qOjNF5G8, WtRnV4r1fb8, hub678mPgjY (2026.04–07)
+- 어썸코리아 국경없는 클래스: 3oozJssFCxY (EP.12), rRj-JV9T4Io (EP.13), YMy7TpNM1K0 (통합본)
+- 안될과학 엔트로피 1부: pVAprjDXiOE (2023-12-14) / 한국고등교육재단 리뷰의 발견: LK61EzE37cs (2023-11-02)
+- SBS D FORUM 그랜드퀘스트 세션6 영상: EaFdThWZZ5Q (2025-06-09)
+- RAND RRA2969-1 공식 페이지 링크 확인 (rand.org, Seok Joon Kwon 공저·CHEY 의뢰 명시)
+- SK하이닉스 뉴스룸 [미래인재 CLASS] ep5 인터뷰 (2026-10-27) — 기명 기고는 미발견(인터뷰 형식)
+- 한국일보 신규: 회색지대 전략 (2026-11-05), 토큰경제학의 시대 (2026-10-01); 연재 코너 "아침을 열며" https://www.hankookilbo.com/news/collect/S-SERIESCOLUMN-1173-503
+- 공학한림원 반도체특위: 공식 naek.or.kr 페이지 비색인 → 보도 링크로 대체 (2024 zdnet / 2025 한국경제 / 2026 뉴스1)
+- Global Asia 원문 URL 확인 (v17no4, 제목 "...Semiconductor Innovation")
+
+### 오류 수정
+- dgevtHcm7ek "한판승부"는 MBC가 아니라 CBS → 수정
+- ndL7V4sgjJM "H200 노땡큐한 중국"의 채널은 MBC 손에잡히는경제 (2025-12-30) → 수정
+
+### 여전히 미발견 (추정 금지, SJ 확인 필요)
+- 지식인사이드 출연분 / 삼프로TV 본채널 출연분 / 사이언스북스 채널 영상 / KBS 다큐 유튜브판
+- MIT Technology Review 기고 (한국판·영문판 모두 검색 불일치)
+- 정형돈TV 권석준 1부 / 교양이를 부탁해 "젠슨황도 반한 한국 메모리" 편 URL
+- 잎터뷰 "농업을 묻다" Iq8nTfLjTBM (제목에 권석준 명시, 채널 미검증 → 보류)
