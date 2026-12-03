@@ -224,6 +224,19 @@ a.rc{color:inherit}a.rc:hover{color:inherit}
 .py{font-family:var(--fm);font-size:.75rem;color:var(--txt-m);white-space:nowrap}
 .pb{display:inline-block;font-size:.6rem;font-weight:700;padding:.15rem .45rem;border-radius:100px;background:#fef3c7;color:#92400e;margin-left:.5rem;vertical-align:middle}
 
+/* === COLUMN ARCHIVE === */
+.arch-panel{background:var(--bg-card);border:1px solid var(--bdr);border-radius:var(--rl);padding:2rem 2.25rem 1.5rem;margin-bottom:2.5rem;box-shadow:var(--sh-s)}
+.arch-head h4{font-family:var(--fd);font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:.3rem}
+.arch-head p{font-size:.78rem;color:var(--txt-m);margin-bottom:1.25rem}
+.arch-head p a{color:var(--acc-t);text-decoration:none;font-weight:600}
+.arch-head p a:hover{color:var(--navy)}
+.arch{columns:2;column-gap:3rem}
+.arch-item{display:flex;gap:1rem;align-items:baseline;padding:.52rem 0;border-bottom:1px solid var(--bdr);text-decoration:none;color:inherit;break-inside:avoid}
+.arch-item:hover .arch-t{color:var(--navy)}
+.arch-d{font-family:var(--fm);font-size:.7rem;color:var(--acc-t);white-space:nowrap}
+.arch-t{font-size:.84rem;font-weight:500;line-height:1.45;transition:color .2s}
+@media(max-width:800px){.arch{columns:1}}
+
 /* === TIMELINE === */
 .tl{position:relative;padding-left:2.5rem;max-width:700px;margin-top:2rem}
 .tl::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--bdr)}
@@ -519,13 +532,38 @@ footer a:hover{color:var(--acc)}
   </div>
 
   <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>칼럼/기고</span><span data-en>Columns/Articles</span><span data-cn>专栏/撰稿</span></h3>
+  <div class="arch-panel fu">
+    <div class="arch-head">
+      <h4><span data-ko>한국일보 연재 칼럼 [아침을 열며] — 전체 아카이브</span><span data-en>Hankook Ilbo Monthly Column — Complete Archive</span><span data-cn>韩国日报专栏连载 — 完整存档</span></h4>
+      <p><span data-ko>2025년 2월부터 매월 연재 중 · 총 23편</span><span data-en>Monthly since February 2025 · 23 columns</span><span data-cn>自2025年2月起每月连载 · 共23篇</span> · <a href="https://www.hankookilbo.com/news/collect/S-SERIESCOLUMN-1173-503" target="_blank"><span data-ko>연재 페이지 ↗</span><span data-en>Series page ↗</span><span data-cn>连载页面 ↗</span></a></p>
+    </div>
+    <div class="arch">
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026120209460004114" target="_blank"><span class="arch-d">2026.12.03</span><span class="arch-t">한국 반도체, 다른 치킨게임을 준비할 시점</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026110409540001506" target="_blank"><span class="arch-d">2026.11.05</span><span class="arch-t">'회색지대 전략', 한국의 중국 반도체 대응법</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026093009160000456" target="_blank"><span class="arch-d">2026.10.01</span><span class="arch-t">토큰경제학의 시대: 저렴한 토큰의 값비싼 대가</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026082609500005357" target="_blank"><span class="arch-d">2026.08.27</span><span class="arch-t">메모리 슈퍼사이클, 시나리오 대응이 필요하다</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026072909480000545" target="_blank"><span class="arch-d">2026.07.30</span><span class="arch-t">"추월, 한국 반도체"… 중국의 이우위직 전략</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026070109460004438" target="_blank"><span class="arch-d">2026.07.02</span><span class="arch-t">'기정학(技政學)' 시대의 새로운 투키디데스 함정</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026060214060005378" target="_blank"><span class="arch-d">2026.06.04</span><span class="arch-t">대한민국 '소버린 AI'를 위한 비대칭 전략</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026050609440000585" target="_blank"><span class="arch-d">2026.05.07</span><span class="arch-t">'대체 불가능성'이 AI시대 기술 주권이다</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026040809360002623" target="_blank"><span class="arch-d">2026.04.09</span><span class="arch-t">삼성과 SK하이닉스의 터보퀀트 100% 활용법</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026031014340000007" target="_blank"><span class="arch-d">2026.03.12</span><span class="arch-t">한국형 '소버린 AI'가 놓치지 말아야 할 것들</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026021016040003277" target="_blank"><span class="arch-d">2026.02.12</span><span class="arch-t">트럼프 2기, '제네시스 프로그램'의 노림수</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026011315300005359" target="_blank"><span class="arch-d">2026.01.15</span><span class="arch-t">GDP 대신 국가총지능지수(GDI)의 시대</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025121515220002651" target="_blank"><span class="arch-d">2025.12.18</span><span class="arch-t">젠슨 황의 선물, 26만 장 GPU의 의미</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025111910030003627" target="_blank"><span class="arch-d">2025.11.20</span><span class="arch-t">미국의 '프렌드 쇼어링' 전략에서 한국이 최적 국가인 이유</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025102110500000604" target="_blank"><span class="arch-d">2025.10.23</span><span class="arch-t">6세대 이후 HBM, 엔비디아의 심상찮은 움직임</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025091616040000598" target="_blank"><span class="arch-d">2025.09.18</span><span class="arch-t">인텔의 '쇠락 역사'가 삼성전자에 주는 교훈</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025072416250000300" target="_blank"><span class="arch-d">2025.08.14</span><span class="arch-t">대한민국, 반도체도 하청 신세 될 수 있다</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025071116380000425" target="_blank"><span class="arch-d">2025.07.17</span><span class="arch-t">엔비디아, 중국몽을 꿈꾸는 이유</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025061715400001234" target="_blank"><span class="arch-d">2025.06.19</span><span class="arch-t">'AI·반도체·에너지' 경쟁력과 AIX 이슈</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025052010240001019" target="_blank"><span class="arch-d">2025.05.22</span><span class="arch-t">역풍 우려되는 트럼프의 대중 반도체 견제</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025042210410002080" target="_blank"><span class="arch-d">2025.04.24</span><span class="arch-t">미·중 과학기술 역전 시대의 의미</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025032414080004357" target="_blank"><span class="arch-d">2025.03.27</span><span class="arch-t">'실리콘 트라이앵글' 속 대만과 한국</span></a>
+      <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2025021811010004219" target="_blank"><span class="arch-d">2025.02.20</span><span class="arch-t">위기의 한국… "미·중 AI 데탕트는 없다"</span></a>
+    </div>
+  </div>
   <div class="mg">
-    <a href="https://www.hankookilbo.com/news/article/A2026110409540001506" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3>한국일보 — "'회색지대 전략', 한국의 중국 반도체 대응법"</h3><p class="src"><span data-ko>한국일보 칼럼 [아침을 열며]</span><span data-en>Hankook Ilbo Column</span><span data-cn>韩国日报专栏</span></p><p class="dt">2026.11</p></a>
-    <a href="https://www.hankookilbo.com/news/article/A2026093009160000456" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3>한국일보 — "토큰경제학의 시대: 저렴한 토큰의 값비싼 대가"</h3><p class="src"><span data-ko>한국일보 칼럼 [아침을 열며]</span><span data-en>Hankook Ilbo Column</span><span data-cn>韩国日报专栏</span></p><p class="dt">2026.10</p></a>
-    <a href="https://www.hankookilbo.com/News/Read/A2025021811010004219" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3>한국일보 — "미·중 AI 데탕트는 없다"</h3><p class="src">한국일보 칼럼</p><p class="dt">2025.02</p></a>
-    <a href="https://www.hankookilbo.com/News/Read/A2025032414080004357" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3>한국일보 — "'실리콘 트라이앵글' 속 대만과 한국"</h3><p class="src">한국일보 칼럼</p><p class="dt">2025.03</p></a>
-    <a href="https://www.hankookilbo.com/News/Read/A2025061715400001234" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3>한국일보 — "AI·반도체·에너지 경쟁력과 AIX 이슈"</h3><p class="src">한국일보 칼럼</p><p class="dt">2025.06</p></a>
-    <a href="https://www.hankookilbo.com/News/Read/A2025072416250000300" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3>한국일보 — "AI 시대, 한국 메모리 반도체 생존 전략"</h3><p class="src">한국일보 칼럼</p><p class="dt">2025.07/08</p></a>
     <a href="https://crossroads.apctp.org/webzn/235/view.do" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3><span data-ko>CROSSROADS (APCTP) — "양자컴퓨터는 비트코인을 깰 수 있을까?" (1)</span><span data-en>CROSSROADS (APCTP) — "Can Quantum Computers Break Bitcoin?" (1)</span><span data-cn>CROSSROADS (APCTP) — "量子计算机能破解比特币吗？" (1)</span></h3><p class="src"><span data-ko>아시아태평양이론물리센터 CROSSROADS</span><span data-en>Asia Pacific Center for Theoretical Physics CROSSROADS</span><span data-cn>亚太理论物理中心 CROSSROADS</span></p><p class="dt">2025</p></a>
     <a href="https://crossroads.apctp.org/cop/bbs/000000000000/selectArticleDetail.do?nttId=4234" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3><span data-ko>CROSSROADS (APCTP) — "양자컴퓨터는 비트코인을 깰 수 있을까?" (2)</span><span data-en>CROSSROADS (APCTP) — "Can Quantum Computers Break Bitcoin?" (2)</span><span data-cn>CROSSROADS (APCTP) — "量子计算机能破解比特币吗？" (2)</span></h3><p class="src"><span data-ko>아시아태평양이론물리센터 CROSSROADS</span><span data-en>Asia Pacific Center for Theoretical Physics CROSSROADS</span><span data-cn>亚太理论物理中心 CROSSROADS</span></p><p class="dt">2025</p></a>
     <a href="https://horizon.kias.re.kr/29873/" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3>Horizon (고등과학원) — "물리 기반 신경망(PINN)이란 무엇인가"</h3><p class="src">고등과학원 Horizon</p><p class="dt">2024</p></a>
