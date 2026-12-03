@@ -20,7 +20,33 @@
 <meta property="twitter:description" content="Associate Professor & Associate Dean at SKKU. Semiconductor engineer, industry strategist, policy advisor, and bestselling author.">
 <meta property="twitter:image" content="https://sjoonkwon.com/og-image.jpg">
 
+<link rel="canonical" href="https://sjoonkwon.com/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Seokjoon Kwon",
+  "alternateName": ["권석준", "S. Joon Kwon", "權錫俊"],
+  "honorificSuffix": "Ph.D.",
+  "jobTitle": "Associate Professor & Associate Dean of Engineering",
+  "worksFor": {"@type": "CollegeOrUniversity", "name": "Sungkyunkwan University (SKKU)"},
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "Massachusetts Institute of Technology"},
+    {"@type": "CollegeOrUniversity", "name": "Seoul National University"}
+  ],
+  "url": "https://sjoonkwon.com/",
+  "image": "https://sjoonkwon.com/assets/portrait_sjk_2026.jpg",
+  "description": "Semiconductor engineer, industry strategist, policy advisor, and bestselling author bridging next-generation semiconductor R&D with global supply chain strategy.",
+  "sameAs": [
+    "https://scholar.google.com/citations?user=WkNo59sAAAAJ",
+    "https://orcid.org/0000-0002-1037-2743",
+    "https://www.youtube.com/@skipperprofkwontech",
+    "https://sites.google.com/view/spmdl/home"
+  ],
+  "knowsAbout": ["Semiconductors", "Semiconductor supply chains", "AI hardware", "Energy systems", "Technology policy", "Computational materials design"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -74,6 +100,7 @@ nav.scrolled{box-shadow:var(--sh-s);background:rgba(250,248,244,.96)}
 .nav-links{display:flex;gap:.25rem;align-items:center}
 .nav-links a{font-size:.82rem;font-weight:500;color:var(--txt2);text-decoration:none;padding:.4rem .75rem;border-radius:var(--r);transition:all .2s cubic-bezier(0.4,0,0.2,1)}
 .nav-links a:hover{color:var(--txt);background:rgba(217,164,65,.08);transform:translateY(-1px)}
+.nav-links a.active{color:var(--navy);background:rgba(36,66,113,.08);font-weight:600}
 .lang-group{display:flex;gap:2px;margin-left:.75rem}
 .lang-btn{font-size:.7rem;font-weight:700;letter-spacing:.06em;padding:.3rem .6rem;border:1.5px solid var(--bdr);border-radius:0;background:none;cursor:pointer;color:var(--txt2);transition:all .2s cubic-bezier(0.4,0,0.2,1)}
 .lang-btn:first-child{border-radius:100px 0 0 100px}
@@ -308,9 +335,9 @@ footer a:hover{color:var(--acc)}
     <a href="#career"><span data-ko>경력</span><span data-en>Career</span><span data-cn>履历</span></a>
     <a href="#contact"><span data-ko>연락처</span><span data-en>Contact</span><span data-cn>联系</span></a>
     <div class="lang-group">
-      <button class="lang-btn active" onclick="setLang('ko')">한국어</button>
-      <button class="lang-btn" onclick="setLang('en')">ENG</button>
-      <button class="lang-btn" onclick="setLang('cn')">中文</button>
+      <button class="lang-btn active" aria-pressed="true" onclick="setLang('ko')">한국어</button>
+      <button class="lang-btn" aria-pressed="false" onclick="setLang('en')">ENG</button>
+      <button class="lang-btn" aria-pressed="false" onclick="setLang('cn')">中文</button>
     </div>
   </div>
   <button class="nav-mob" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">
@@ -634,7 +661,7 @@ footer a:hover{color:var(--acc)}
   <div class="bg-grid">
     <div class="bc fu">
       <div class="bc-em">
-        <img src="https://image.yes24.com/goods/114338366/XL" alt="반도체 삼국지 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <img src="assets/book_samgukji.jpg" alt="반도체 삼국지 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <div style="display:none;font-size:3rem;">📘</div>
       </div>
       <h3><span data-ko>반도체 삼국지</span><span data-en>Three Kingdoms of Semiconductor</span><span data-cn>半导体三国志</span></h3>
@@ -649,7 +676,7 @@ footer a:hover{color:var(--acc)}
     </div>
     <div class="bc fu">
       <div class="bc-em">
-        <img src="https://image.yes24.com/goods/124750079/XL" alt="차세대 반도체 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <img src="assets/book_nextgen.jpg" alt="차세대 반도체 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <div style="display:none;font-size:3rem;">📗</div>
       </div>
       <h3><span data-ko>차세대 반도체</span><span data-en>Next Generation Semiconductor</span><span data-cn>新一代半导体</span></h3>
@@ -663,7 +690,7 @@ footer a:hover{color:var(--acc)}
     </div>
     <div class="bc fu">
       <div class="bc-em">
-        <img src="https://mamoth.co.kr/wp-content/uploads/2025/01/미중-관계-레볼루션-표지.jpg" alt="미중 관계 레볼루션 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <img src="assets/book_uschina.jpg" alt="미중 관계 레볼루션 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <div style="display:none;font-size:3rem;">📕</div>
       </div>
       <h3><span data-ko>미중 관계 레볼루션</span><span data-en>Revolution of the US-China Relation</span><span data-cn>美中关系革命</span></h3>
@@ -675,7 +702,7 @@ footer a:hover{color:var(--acc)}
     </div>
     <div class="bc fu">
       <div class="bc-em">
-        <img src="book_china_rising.jpg" alt="차이나 반도체 라이징 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <img src="assets/book_china_rising_front.jpg" alt="차이나 반도체 라이징 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <div style="font-size:3rem;display:none;">📕</div>
       </div>
       <h3><span data-ko>차이나 반도체 라이징</span><span data-en>China Semiconductor Rising</span><span data-cn>中国半导体崛起</span></h3>
@@ -889,6 +916,7 @@ function setLang(lang) {
   if (typeof event !== 'undefined' && event && event.target && event.target.classList) event.target.classList.add('active');
   document.getElementById('navLinks').classList.remove('open');
   try { localStorage.setItem('siteLang', lang); } catch (e) {}
+  document.querySelectorAll('.lang-btn').forEach(function(b){ b.setAttribute('aria-pressed', b.classList.contains('active') ? 'true' : 'false'); });
 }
 
 // Auto-detect language on first visit (saved choice wins)
@@ -922,6 +950,23 @@ document.querySelectorAll('.nav-links a').forEach(function(a) {
 // Intersection Observer for fade-up animations
 // Using a more robust approach that also handles elements already in view on load
 document.addEventListener('DOMContentLoaded', function() {
+  // Scrollspy
+  (function(){
+    var secIds = ['strategy','advisory','media','books','research','simulators','publications','career','contact'];
+    var links = {};
+    document.querySelectorAll('.nav-links a[href^="#"]').forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
+    if ('IntersectionObserver' in window) {
+      var spy = new IntersectionObserver(function(es){
+        es.forEach(function(e){
+          if (e.isIntersecting) {
+            Object.values(links).forEach(function(a){ a.classList.remove('active'); });
+            var a = links[e.target.id]; if (a) a.classList.add('active');
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      secIds.forEach(function(id){ var el = document.getElementById(id); if (el) spy.observe(el); });
+    }
+  })();
   var fuEls = document.querySelectorAll('.fu');
   if ('IntersectionObserver' in window) {
     var obs = new IntersectionObserver(function(entries) {
