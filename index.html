@@ -50,7 +50,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 /* === VARIABLES === */
@@ -61,10 +61,9 @@
   --bdr: #E7E2D8; --bdr-d: #30507F;
   --sh-s: 0 1px 3px rgba(22,41,74,.07); --sh-m: 0 6px 20px rgba(22,41,74,.1); --sh-l: 0 16px 48px rgba(22,41,74,.16);
   --r: 6px; --rl: 10px; --max: 1200px; --nav: 64px;
-  --fd: 'Source Serif 4','Noto Serif KR','Noto Serif SC',serif;
-  --fb: 'Inter','Pretendard Variable',Pretendard,'Noto Sans KR','Noto Sans SC',sans-serif;
+  --fd: 'Source Serif 4','Noto Serif KR',serif;
+  --fb: 'Inter','Pretendard Variable',Pretendard,'Noto Sans KR',sans-serif;
   --fk: 'Noto Serif KR',serif; --fkb: 'Pretendard Variable','Noto Sans KR',sans-serif;
-  --fc: 'Noto Serif SC',serif; --fcb: 'Noto Sans SC',sans-serif;
   --fm: 'JetBrains Mono',monospace;
 }
 ::selection{background:var(--navy);color:#fff}
@@ -79,17 +78,9 @@ body{font-family:var(--fb);background:var(--bg);color:var(--txt);line-height:1.7
 
 /* === TRILINGUAL SYSTEM === */
 /* Default: Korean visible */
-[data-en],[data-cn]{display:none}
+[data-en]{display:none}
 body.en [data-ko]{display:none}
 body.en [data-en]{display:revert}
-body.en [data-cn]{display:none}
-body.cn [data-ko]{display:none}
-body.cn [data-en]{display:none}
-body.cn [data-cn]{display:revert}
-
-/* Chinese-specific font adjustments */
-body.cn{font-family:'Noto Sans SC','DM Sans',sans-serif}
-body.cn .section-title,body.cn .hero-name-kr{font-family:var(--fc)}
 
 /* === NAV === */
 nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(1.5rem,4vw,3rem);background:rgba(250,248,244,.9);backdrop-filter:blur(20px) saturate(1.8);border-bottom:1px solid var(--bdr);transition:all .3s cubic-bezier(0.4,0,0.2,1)}
@@ -234,6 +225,8 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 .bt{display:inline-block;font-size:.65rem;font-weight:700;padding:.2rem .55rem;border-radius:100px;margin-top:.75rem}
 .bt-best{background:#fef3c7;color:#92400e}.bt-sj{background:#dbeafe;color:#1e40af}.bt-new{background:#fce7f3;color:#9d174d}
 
+.bcn{font-size:.78rem;color:var(--txt-m);margin:-0.1rem 0 .5rem;font-family:'Noto Serif SC','Noto Serif KR',serif}
+
 /* === RESEARCH GRID === */
 .rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.25rem}
 .rc{background:var(--bg-card-dark);border:1px solid var(--bdr-d);border-radius:var(--rl);padding:1.75rem;transition:all .3s cubic-bezier(0.4,0,0.2,1)}
@@ -325,21 +318,20 @@ footer a:hover{color:var(--acc)}
 <nav id="nav">
   <a href="#" class="nav-logo">S. Joon <span>Kwon</span></a>
   <div class="nav-links" id="navLinks">
-    <a href="https://www.youtube.com/@skipperprofkwontech" target="_blank"><span data-ko>유튜브 채널</span><span data-en>YouTube</span><span data-cn>YouTube频道</span></a>
-    <a href="#strategy"><span data-ko>전략·자문</span><span data-en>Strategy</span><span data-cn>战略·咨询</span></a>
-    <a href="#advisory"><span data-ko>정부 자문</span><span data-en>Advisory</span><span data-cn>政府顾问</span></a>
-    <a href="#media"><span data-ko>미디어</span><span data-en>Media</span><span data-cn>媒体</span></a>
-    <a href="#books"><span data-ko>저서</span><span data-en>Books</span><span data-cn>著作</span></a>
-    <a href="#research"><span data-ko>연구</span><span data-en>Research</span><span data-cn>研究</span></a>
-    <a href="#simulators"><span data-ko>시뮬레이터</span><span data-en>Simulators</span><span data-cn>模拟器</span></a>
-    <a href="#publications"><span data-ko>논문</span><span data-en>Papers</span><span data-cn>论文</span></a>
-    <a href="#career"><span data-ko>경력</span><span data-en>Career</span><span data-cn>履历</span></a>
-    <a href="#contact"><span data-ko>연락처</span><span data-en>Contact</span><span data-cn>联系</span></a>
+    <a href="https://www.youtube.com/@skipperprofkwontech" target="_blank"><span data-ko>유튜브 채널</span><span data-en>YouTube</span></a>
+    <a href="#strategy"><span data-ko>전략·자문</span><span data-en>Strategy</span></a>
+    <a href="#advisory"><span data-ko>정부 자문</span><span data-en>Advisory</span></a>
+    <a href="#media"><span data-ko>미디어</span><span data-en>Media</span></a>
+    <a href="#books"><span data-ko>저서</span><span data-en>Books</span></a>
+    <a href="#research"><span data-ko>연구</span><span data-en>Research</span></a>
+    <a href="#simulators"><span data-ko>시뮬레이터</span><span data-en>Simulators</span></a>
+    <a href="#publications"><span data-ko>논문</span><span data-en>Papers</span></a>
+    <a href="#career"><span data-ko>경력</span><span data-en>Career</span></a>
+    <a href="#contact"><span data-ko>연락처</span><span data-en>Contact</span></a>
     <div class="lang-group">
       <button class="lang-btn active" aria-pressed="true" onclick="setLang('ko')">한국어</button>
       <button class="lang-btn" aria-pressed="false" onclick="setLang('en')">ENG</button>
-      <button class="lang-btn" aria-pressed="false" onclick="setLang('cn')">中文</button>
-    </div>
+          </div>
   </div>
   <button class="nav-mob" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">
     <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -353,47 +345,47 @@ footer a:hover{color:var(--acc)}
     <div class="hero-label">
       <span data-ko>성균관대학교 공과대학 부학장</span>
       <span data-en>Associate Dean, School of Engineering, SKKU</span>
-      <span data-cn>成均馆大学工学院副院长</span>
+      
     </div>
     <h1 class="hero-name">Seokjoon Kwon</h1>
     <div class="hero-name-sub">(S. Joon Kwon), Ph.D.</div>
     <p class="hero-name-kr">
       <span data-ko>권석준 · 權錫俊</span>
       <span data-en>권석준 · 權錫俊</span>
-      <span data-cn>权锡俊 · 權錫俊</span>
+      
     </p>
     <p class="hero-title">
       <span data-ko><strong>반도체 공학자</strong>이자 <strong>산업 전략가</strong>, <strong>정책 자문위원</strong>, 그리고 <strong>베스트셀러 저자</strong>.<br>차세대 반도체 소재·공정 연구와 글로벌 반도체 공급망 전략을 결합하여, 학계·산업계·정부를 잇는 다리 역할을 수행합니다.</span>
       <span data-en><strong>Semiconductor engineer</strong>, <strong>industry strategist</strong>, <strong>policy advisor</strong>, and <strong>bestselling author</strong>.<br>Bridging next-gen semiconductor R&D with global supply chain strategy — connecting academia, industry, and government.</span>
-      <span data-cn><strong>半导体工程师</strong>、<strong>产业战略家</strong>、<strong>政策顾问</strong>及<strong>畅销书作者</strong>。<br>将新一代半导体材料与工艺研究同全球供应链战略相结合，搭建学术界、产业界与政府之间的桥梁。</span>
+      
     </p>
     <div class="hero-roles">
-      <span class="role-chip ac"><span data-ko>반도체 전략가</span><span data-en>Semiconductor Strategist</span><span data-cn>半导体战略家</span></span>
-      <span class="role-chip"><span data-ko>정책 자문위원</span><span data-en>Policy Advisor</span><span data-cn>政策顾问</span></span>
-      <span class="role-chip"><span data-ko>베스트셀러 저자</span><span data-en>Bestselling Author</span><span data-cn>畅销书作者</span></span>
-      <span class="role-chip"><span data-ko>과학 커뮤니케이터</span><span data-en>Science Communicator</span><span data-cn>科学传播者</span></span>
-      <span class="role-chip"><span data-ko>기술 컨설턴트</span><span data-en>Tech Consultant</span><span data-cn>技术顾问</span></span>
+      <span class="role-chip ac"><span data-ko>반도체 전략가</span><span data-en>Semiconductor Strategist</span></span>
+      <span class="role-chip"><span data-ko>정책 자문위원</span><span data-en>Policy Advisor</span></span>
+      <span class="role-chip"><span data-ko>베스트셀러 저자</span><span data-en>Bestselling Author</span></span>
+      <span class="role-chip"><span data-ko>과학 커뮤니케이터</span><span data-en>Science Communicator</span></span>
+      <span class="role-chip"><span data-ko>기술 컨설턴트</span><span data-en>Tech Consultant</span></span>
     </div>
     <div class="hero-cta">
-      <a href="#contact" class="btn btn-primary"><span data-ko>협업·자문 문의</span><span data-en>Professional Inquiries</span><span data-cn>合作·咨询</span></a>
-      <a href="#strategy" class="btn btn-ghost"><span data-ko>주요 활동 보기</span><span data-en>Explore My Work</span><span data-cn>查看主要工作</span></a>
+      <a href="#contact" class="btn btn-primary"><span data-ko>협업·자문 문의</span><span data-en>Professional Inquiries</span></a>
+      <a href="#strategy" class="btn btn-ghost"><span data-ko>주요 활동 보기</span><span data-en>Explore My Work</span></a>
     </div>
     <div class="hero-stats">
       <div>
         <div class="hero-stat-num">6</div>
-        <div class="hero-stat-label"><span data-ko>저서</span><span data-en>Books</span><span data-cn>著作</span></div>
+        <div class="hero-stat-label"><span data-ko>저서</span><span data-en>Books</span></div>
       </div>
       <div>
         <div class="hero-stat-num">24</div>
-        <div class="hero-stat-label"><span data-ko>특허 (미국 5건)</span><span data-en>Patents (5 US)</span><span data-cn>专利（含5项美国）</span></div>
+        <div class="hero-stat-label"><span data-ko>특허 (미국 5건)</span><span data-en>Patents (5 US)</span></div>
       </div>
       <div>
         <div class="hero-stat-num">4</div>
-        <div class="hero-stat-label"><span data-ko>정부자문 부처</span><span data-en>Gov. Advisory Depts.</span><span data-cn>政府咨询部门</span></div>
+        <div class="hero-stat-label"><span data-ko>정부자문 부처</span><span data-en>Gov. Advisory Depts.</span></div>
       </div>
       <div>
         <div class="hero-stat-num">100+</div>
-        <div class="hero-stat-label"><span data-ko>미디어 출연</span><span data-en>Media Appearances</span><span data-cn>媒体出演</span></div>
+        <div class="hero-stat-label"><span data-ko>미디어 출연</span><span data-en>Media Appearances</span></div>
       </div>
     </div>
   </div>
@@ -409,7 +401,7 @@ footer a:hover{color:var(--acc)}
   <div class="cb-in">
     <div class="cb-item">
       <div class="cb-l">Position</div>
-      <div class="cb-v"><span data-ko>부교수 · 공과대학 부학장, 성균관대</span><span data-en>Assoc. Professor &amp; Assoc. Dean, SKKU</span><span data-cn>副教授 · 工学院副院长, 成均馆大学</span></div>
+      <div class="cb-v"><span data-ko>부교수 · 공과대학 부학장, 성균관대</span><span data-en>Assoc. Professor &amp; Assoc. Dean, SKKU</span></div>
     </div>
     <div class="cb-item">
       <div class="cb-l">Education</div>
@@ -417,7 +409,7 @@ footer a:hover{color:var(--acc)}
     </div>
     <div class="cb-item">
       <div class="cb-l">Departments</div>
-      <div class="cb-v"><span data-ko>화학공학 · 반도체융합 · 미래에너지 · 양자정보</span><span data-en>ChemE · Semiconductor · Energy · Quantum</span><span data-cn>化工 · 半导体融合 · 未来能源 · 量子信息</span></div>
+      <div class="cb-v"><span data-ko>화학공학 · 반도체융합 · 미래에너지 · 양자정보</span><span data-en>ChemE · Semiconductor · Energy · Quantum</span></div>
     </div>
     <div class="cb-item">
       <div class="cb-l">Citations</div>
@@ -433,20 +425,20 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== STRATEGY & CONSULTING ==================== -->
 <section id="strategy">
 <div class="si">
-  <div class="sl fu"><span data-ko>전략 컨설팅</span><span data-en>Strategic Consulting</span><span data-cn>战略咨询</span></div>
-  <h2 class="st fu"><span data-ko>글로벌 반도체 전략의 최전선</span><span data-en>At the Forefront of Global Semiconductor Strategy</span><span data-cn>全球半导体战略的最前线</span></h2>
+  <div class="sl fu"><span data-ko>전략 컨설팅</span><span data-en>Strategic Consulting</span></div>
+  <h2 class="st fu"><span data-ko>글로벌 반도체 전략의 최전선</span><span data-en>At the Forefront of Global Semiconductor Strategy</span></h2>
   <p class="ss fu">
     <span data-ko>RAND Corporation, 최종현학술원, KDI, KCCI 등 국내외 주요 기관과 협업하며, Samsung Electronics, SK Hynix, Saudi Aramco, Corning, Barclays 등 글로벌 기업에 반도체·AI 전략을 자문합니다.</span>
     <span data-en>Collaborating with RAND Corporation, CHEY Institute, KDI, and KCCI, while advising Samsung Electronics, SK Hynix, Saudi Aramco, Corning, and Barclays on semiconductor & AI strategy.</span>
-    <span data-cn>与RAND公司、崔钟贤学术院、KDI、KCCI等国内外主要机构合作，同时为三星电子、SK海力士、沙特阿美、康宁、巴克莱等全球企业提供半导体·AI战略咨询。</span>
+    
   </p>
   <div class="cg">
-    <div class="cc fu"><div class="cc-flag">🇺🇸🇰🇷</div><div class="cc-org">CHEY Institute & RAND Corporation</div><h3><span data-ko>글로벌 반도체 공급망 안정성 및 경제안보 연구</span><span data-en>Global Semiconductor Supply Chain Stability & Economic Security</span><span data-cn>全球半导体供应链稳定性与经济安全研究</span></h3><p><span data-ko>미·중 패권 경쟁 속 한국의 반도체 정책 옵션 시뮬레이션. RAND 보고서로 출간.</span><span data-en>Policy game simulating Korea's semiconductor options amid US-China rivalry. Published as RAND report.</span><span data-cn>模拟美中竞争中韩国半导体政策选项的政策博弈，以RAND报告形式出版。</span></p><div class="cc-meta">2022–2023</div></div>
-    <div class="cc fu"><div class="cc-flag">🇰🇷🇬🇧</div><div class="cc-org">KDI & U.K. DSIT</div><h3><span data-ko>한·영 반도체, AI, 양자컴퓨터 협력 연구</span><span data-en>Korea-UK Bilateral Collaboration: Semiconductor, AI & Quantum</span><span data-cn>韩英半导体、AI、量子计算机合作研究</span></h3><p><span data-ko>한국개발연구원(KDI)과 영국 과학혁신기술부(DSIT) 공동 연구.</span><span data-en>Joint study between KDI and UK Dept. of Science, Innovation & Technology.</span><span data-cn>韩国开发研究院与英国科学创新技术部联合研究。</span></p><div class="cc-meta">2024–2025</div></div>
-    <div class="cc fu"><div class="cc-flag">🇰🇷</div><div class="cc-org">KCCI (대한상공회의소)</div><h3><span data-ko>AI 반도체 미래 방향 연구</span><span data-en>Future Direction of AI-Specific Semiconductors</span><span data-cn>AI半导体未来方向研究</span></h3><p><span data-ko>대한상공회의소와 AI 전용 반도체의 미래 방향 및 한국 산업 전략 공동 연구.</span><span data-en>Investigation on AI chip roadmap and Korea's industrial strategy with KCCI.</span><span data-cn>与大韩商工会议所共同研究AI芯片路线图与韩国产业战略。</span></p><div class="cc-meta">2024–2025</div></div>
-    <div class="cc fu"><div class="cc-flag">🇰🇷</div><div class="cc-org">KDB (한국산업은행)</div><h3><span data-ko>경제안보 시대의 글로벌 반도체 가치사슬 전략</span><span data-en>Semiconductor Value Chain Strategy in the Economic Security Era</span><span data-cn>经济安全时代的全球半导体价值链战略</span></h3><p><span data-ko>한국산업은행과 글로벌 반도체 공급망 전략 수립 연구.</span><span data-en>Strategy development for Korea's semiconductor supply chain with KDB.</span><span data-cn>与韩国产业银行合作制定韩国半导体供应链战略。</span></p><div class="cc-meta">2024</div></div>
-    <div class="cc fu"><div class="cc-flag">🇺🇸</div><div class="cc-org">Corning Glass</div><h3><span data-ko>반도체 유리 기판 기술 자문</span><span data-en>Semiconductor Glass Substrate Technology Advisory</span><span data-cn>半导体玻璃基板技术咨询</span></h3><p><span data-ko>차세대 반도체 패키징용 유리 기판 기술 전략 자문.</span><span data-en>Advising on next-gen glass substrate technology for semiconductor packaging.</span><span data-cn>为新一代半导体封装用玻璃基板技术提供战略咨询。</span></p><div class="cc-meta">2026–</div></div>
-    <div class="cc fu"><div class="cc-flag">🇬🇧🇯🇵</div><div class="cc-org">Barclays · Nomura · Baillie Gifford · Samsung Securities</div><h3><span data-ko>글로벌 금융기관 반도체·AI 산업 자문</span><span data-en>Semiconductor & AI Advisory for Global Financial Institutions</span><span data-cn>为全球金融机构提供半导体·AI产业咨询</span></h3><p><span data-ko>DRAM, HBM 시장 전망 및 AI 반도체 투자 전략 자문. 일본 METI 인력 양성 자문 포함.</span><span data-en>Advising on DRAM/HBM outlook and AI chip investment strategy. Includes METI (Japan) advisory.</span><span data-cn>提供DRAM、HBM市场展望及AI芯片投资战略咨询，包括日本经产省人才培养咨询。</span></p><div class="cc-meta">2023–2025</div></div>
+    <div class="cc fu"><div class="cc-flag">🇺🇸🇰🇷</div><div class="cc-org">CHEY Institute & RAND Corporation</div><h3><span data-ko>글로벌 반도체 공급망 안정성 및 경제안보 연구</span><span data-en>Global Semiconductor Supply Chain Stability & Economic Security</span></h3><p><span data-ko>미·중 패권 경쟁 속 한국의 반도체 정책 옵션 시뮬레이션. RAND 보고서로 출간.</span><span data-en>Policy game simulating Korea's semiconductor options amid US-China rivalry. Published as RAND report.</span></p><div class="cc-meta">2022–2023</div></div>
+    <div class="cc fu"><div class="cc-flag">🇰🇷🇬🇧</div><div class="cc-org">KDI & U.K. DSIT</div><h3><span data-ko>한·영 반도체, AI, 양자컴퓨터 협력 연구</span><span data-en>Korea-UK Bilateral Collaboration: Semiconductor, AI & Quantum</span></h3><p><span data-ko>한국개발연구원(KDI)과 영국 과학혁신기술부(DSIT) 공동 연구.</span><span data-en>Joint study between KDI and UK Dept. of Science, Innovation & Technology.</span></p><div class="cc-meta">2024–2025</div></div>
+    <div class="cc fu"><div class="cc-flag">🇰🇷</div><div class="cc-org">KCCI (대한상공회의소)</div><h3><span data-ko>AI 반도체 미래 방향 연구</span><span data-en>Future Direction of AI-Specific Semiconductors</span></h3><p><span data-ko>대한상공회의소와 AI 전용 반도체의 미래 방향 및 한국 산업 전략 공동 연구.</span><span data-en>Investigation on AI chip roadmap and Korea's industrial strategy with KCCI.</span></p><div class="cc-meta">2024–2025</div></div>
+    <div class="cc fu"><div class="cc-flag">🇰🇷</div><div class="cc-org">KDB (한국산업은행)</div><h3><span data-ko>경제안보 시대의 글로벌 반도체 가치사슬 전략</span><span data-en>Semiconductor Value Chain Strategy in the Economic Security Era</span></h3><p><span data-ko>한국산업은행과 글로벌 반도체 공급망 전략 수립 연구.</span><span data-en>Strategy development for Korea's semiconductor supply chain with KDB.</span></p><div class="cc-meta">2024</div></div>
+    <div class="cc fu"><div class="cc-flag">🇺🇸</div><div class="cc-org">Corning Glass</div><h3><span data-ko>반도체 유리 기판 기술 자문</span><span data-en>Semiconductor Glass Substrate Technology Advisory</span></h3><p><span data-ko>차세대 반도체 패키징용 유리 기판 기술 전략 자문.</span><span data-en>Advising on next-gen glass substrate technology for semiconductor packaging.</span></p><div class="cc-meta">2026–</div></div>
+    <div class="cc fu"><div class="cc-flag">🇬🇧🇯🇵</div><div class="cc-org">Barclays · Nomura · Baillie Gifford · Samsung Securities</div><h3><span data-ko>글로벌 금융기관 반도체·AI 산업 자문</span><span data-en>Semiconductor & AI Advisory for Global Financial Institutions</span></h3><p><span data-ko>DRAM, HBM 시장 전망 및 AI 반도체 투자 전략 자문. 일본 METI 인력 양성 자문 포함.</span><span data-en>Advising on DRAM/HBM outlook and AI chip investment strategy. Includes METI (Japan) advisory.</span></p><div class="cc-meta">2023–2025</div></div>
   </div>
 </div>
 </section>
@@ -454,14 +446,14 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== GOVERNMENT ADVISORY ==================== -->
 <section id="advisory" class="dark">
 <div class="si">
-  <div class="sl fu"><span data-ko>정부 자문</span><span data-en>Government Advisory</span><span data-cn>政府顾问</span></div>
-  <h2 class="st fu"><span data-ko>대한민국 반도체·기술 정책의 핵심 자문위원</span><span data-en>Key Advisor to Korea's Semiconductor & Technology Policy</span><span data-cn>韩国半导体·技术政策核心顾问</span></h2>
-  <p class="ss fu"><span data-ko>과학기술정보통신부, 외교부, 산업통상자원부, 금융위원회 등 주요 정부 부처의 자문위원으로 국가 반도체·AI·금융 전략 수립에 참여합니다.</span><span data-en>Serving as committee member for Korea's MSIT, MOFA, MOTIE, and FSC, contributing to national semiconductor, AI, and financial strategy.</span><span data-cn>作为韩国科学技术信息通信部、外交部、产业通商资源部、金融委员会的咨询委员，参与国家半导体·AI·金融战略制定。</span></p>
+  <div class="sl fu"><span data-ko>정부 자문</span><span data-en>Government Advisory</span></div>
+  <h2 class="st fu"><span data-ko>대한민국 반도체·기술 정책의 핵심 자문위원</span><span data-en>Key Advisor to Korea's Semiconductor & Technology Policy</span></h2>
+  <p class="ss fu"><span data-ko>과학기술정보통신부, 외교부, 산업통상자원부, 금융위원회 등 주요 정부 부처의 자문위원으로 국가 반도체·AI·금융 전략 수립에 참여합니다.</span><span data-en>Serving as committee member for Korea's MSIT, MOFA, MOTIE, and FSC, contributing to national semiconductor, AI, and financial strategy.</span></p>
   <div class="gg">
-    <div class="gc fu"><div class="gc-icon">🏛️</div><h3><span data-ko>국가전략기술특별위원회</span><span data-en>National Strategic Technology Committee</span><span data-cn>国家战略技术特别委员会</span></h3><p><span data-ko>과학기술정보통신부(MSIT) 자문위원</span><span data-en>Committee Member, MSIT</span><span data-cn>科学技术信息通信部咨询委员</span></p><div class="yr">2022–present</div></div>
-    <div class="gc fu"><div class="gc-icon">🌐</div><h3><span data-ko>과학·외교 자문위원회</span><span data-en>Science & Foreign Affairs Committee</span><span data-cn>科学·外交咨询委员会</span></h3><p><span data-ko>MSIT · 외교부(MOFA) 합동 자문위원</span><span data-en>Joint Committee, MSIT & MOFA</span><span data-cn>MSIT与外交部联合咨询委员</span></p><div class="yr">2023–present</div></div>
-    <div class="gc fu"><div class="gc-icon">🔗</div><h3><span data-ko>공급망 안정화 위원회</span><span data-en>Supply Chain Stabilization Committee</span><span data-cn>供应链稳定化委员会</span></h3><p><span data-ko>산업통상자원부(MOTIE) 자문위원</span><span data-en>Committee Member, MOTIE</span><span data-cn>产业通商资源部咨询委员</span></p><div class="yr">2024–present</div></div>
-    <div class="gc fu"><div class="gc-icon">💰</div><h3><span data-ko>금융발전심의위원회</span><span data-en>Financial Development Deliberation Committee</span><span data-cn>金融发展审议委员会</span></h3><p><span data-ko>금융위원회(FSC) 민간위원</span><span data-en>Civilian Member, Financial Services Commission (FSC)</span><span data-cn>金融委员会民间委员</span></p><div class="yr">2026–present</div></div>
+    <div class="gc fu"><div class="gc-icon">🏛️</div><h3><span data-ko>국가전략기술특별위원회</span><span data-en>National Strategic Technology Committee</span></h3><p><span data-ko>과학기술정보통신부(MSIT) 자문위원</span><span data-en>Committee Member, MSIT</span></p><div class="yr">2022–present</div></div>
+    <div class="gc fu"><div class="gc-icon">🌐</div><h3><span data-ko>과학·외교 자문위원회</span><span data-en>Science & Foreign Affairs Committee</span></h3><p><span data-ko>MSIT · 외교부(MOFA) 합동 자문위원</span><span data-en>Joint Committee, MSIT & MOFA</span></p><div class="yr">2023–present</div></div>
+    <div class="gc fu"><div class="gc-icon">🔗</div><h3><span data-ko>공급망 안정화 위원회</span><span data-en>Supply Chain Stabilization Committee</span></h3><p><span data-ko>산업통상자원부(MOTIE) 자문위원</span><span data-en>Committee Member, MOTIE</span></p><div class="yr">2024–present</div></div>
+    <div class="gc fu"><div class="gc-icon">💰</div><h3><span data-ko>금융발전심의위원회</span><span data-en>Financial Development Deliberation Committee</span></h3><p><span data-ko>금융위원회(FSC) 민간위원</span><span data-en>Civilian Member, Financial Services Commission (FSC)</span></p><div class="yr">2026–present</div></div>
   </div>
 </div>
 </section>
@@ -469,23 +461,23 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== MEDIA & PRESS ==================== -->
 <section id="media">
 <div class="si">
-  <div class="sl fu"><span data-ko>미디어 · 언론</span><span data-en>Media & Press</span><span data-cn>媒体报道</span></div>
-  <h2 class="st fu"><span data-ko>국내외 주요 언론이 주목하는 반도체 전문가</span><span data-en>A Semiconductor Expert Featured in Global Media</span><span data-cn>备受国内外主要媒体关注的半导体专家</span></h2>
-  <p class="ss fu"><span data-ko>KBS·SBS 다큐멘터리부터 삼프로TV(압권·언더스탠딩), 과학을보다, 교양이를 부탁해, 정형돈TV 등 유튜브 채널, 최종현학술원 강연, 한국일보 칼럼, 그리고 Bloomberg, Financial Times, Global Asia, RAND 등 해외 매체·기관까지 — 반도체·AI·에너지 분야의 폭넓은 미디어 활동.</span><span data-en>From KBS and SBS documentaries to YouTube channels including 3PRO TV (Apkwon &amp; Understanding), Seeing Science, SBS Knowledge News, and Jung Hyung-don's Untitled TV, lectures at the Chey Institute, Hankook Ilbo columns, and international outlets including Bloomberg, the Financial Times, Global Asia, and RAND — an extensive media presence across semiconductors, AI, and energy.</span><span data-cn>从KBS、SBS纪录片到3PRO TV、Seeing Science、SBS知识新闻等YouTube频道，从崔钟贤学术院讲座、韩国日报专栏到Bloomberg、Financial Times、Global Asia、RAND等国际媒体与机构 — 在半导体·AI·能源领域的广泛媒体活动。</span></p>
+  <div class="sl fu"><span data-ko>미디어 · 언론</span><span data-en>Media & Press</span></div>
+  <h2 class="st fu"><span data-ko>국내외 주요 언론이 주목하는 반도체 전문가</span><span data-en>A Semiconductor Expert Featured in Global Media</span></h2>
+  <p class="ss fu"><span data-ko>KBS·SBS 다큐멘터리부터 삼프로TV(압권·언더스탠딩), 과학을보다, 교양이를 부탁해, 정형돈TV 등 유튜브 채널, 최종현학술원 강연, 한국일보 칼럼, 그리고 Bloomberg, Financial Times, Global Asia, RAND 등 해외 매체·기관까지 — 반도체·AI·에너지 분야의 폭넓은 미디어 활동.</span><span data-en>From KBS and SBS documentaries to YouTube channels including 3PRO TV (Apkwon &amp; Understanding), Seeing Science, SBS Knowledge News, and Jung Hyung-don's Untitled TV, lectures at the Chey Institute, Hankook Ilbo columns, and international outlets including Bloomberg, the Financial Times, Global Asia, and RAND — an extensive media presence across semiconductors, AI, and energy.</span></p>
 
-  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>TV/다큐멘터리</span><span data-en>TV/Documentaries</span><span data-cn>电视/纪录片</span></h3>
+  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>TV/다큐멘터리</span><span data-en>TV/Documentaries</span></h3>
   <div class="mg">
-    <a href="https://kstar.kbs.co.kr/list_view.html?idx=388843" target="_blank" class="mc fu"><span class="badge b-tv">TV Documentary</span><h3>KBS 다큐 인사이트 "AI 빅퀘스트" (2부작)</h3><p class="src">KBS · 2026.01.01</p><p class="dt"><span data-ko>권석준 교수 중심 강연으로 구성된 AI 기술과 미래 전략 다큐멘터리</span><span data-en>AI technology and future strategy documentary centered on Prof. Kwon's lectures</span><span data-cn>以权锡俊教授演讲为核心的AI技术与未来战略纪录片</span></p></a>
-    <a href="https://grandquests.sbs.co.kr/1st/speakers/01.html" target="_blank" class="mc fu"><span class="badge b-tv">TV Program</span><h3>SBS 그랜드 퀘스트 (Session 1 연사)</h3><p class="src">SBS · 2024</p><p class="dt"><span data-ko>"옹스트롬 시대, 반도체 기술의 난제들" 주제 발표</span><span data-en>"Angstrom Era: Challenges in Semiconductor Technology"</span><span data-cn>"埃米时代，半导体技术的难题"</span></p></a>
+    <a href="https://kstar.kbs.co.kr/list_view.html?idx=388843" target="_blank" class="mc fu"><span class="badge b-tv">TV Documentary</span><h3>KBS 다큐 인사이트 "AI 빅퀘스트" (2부작)</h3><p class="src">KBS · 2026.01.01</p><p class="dt"><span data-ko>권석준 교수 중심 강연으로 구성된 AI 기술과 미래 전략 다큐멘터리</span><span data-en>AI technology and future strategy documentary centered on Prof. Kwon's lectures</span></p></a>
+    <a href="https://grandquests.sbs.co.kr/1st/speakers/01.html" target="_blank" class="mc fu"><span class="badge b-tv">TV Program</span><h3>SBS 그랜드 퀘스트 (Session 1 연사)</h3><p class="src">SBS · 2024</p><p class="dt"><span data-ko>"옹스트롬 시대, 반도체 기술의 난제들" 주제 발표</span><span data-en>"Angstrom Era: Challenges in Semiconductor Technology"</span></p></a>
     
     <!-- 신규 TV 프로그램 추가 -->
     <a href="https://www.youtube.com/watch?v=dgevtHcm7ek" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/dgevtHcm7ek/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-tv">TV Program</span><h3>CBS 한판승부 — "칩4는 안보동맹이 아니다"</h3><p class="src">CBS 한판승부</p><p class="dt">2022.11.03</p></div></a>
     <a href="https://www.youtube.com/watch?v=iv3080d108w" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/iv3080d108w/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-tv">TV Program</span><h3>MBC 김종배의 시선집중 — 반도체 학과 정원 확대 전망</h3><p class="src">MBC 김종배의 시선집중</p><p class="dt">2022.06.16</p></div></a>
   </div>
 
-  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>유튜브</span><span data-en>YouTube</span><span data-cn>YouTube</span></h3>
+  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>유튜브</span><span data-en>YouTube</span></h3>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:1.5rem 0 1rem;"><span data-ko>삼프로TV 압권 — 반도체 삼국지 시리즈</span><span data-en>3PRO TV — Semiconductor Trilogy Series</span><span data-cn>3PRO TV — 半导体三国志系列</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:1.5rem 0 1rem;"><span data-ko>삼프로TV 압권 — 반도체 삼국지 시리즈</span><span data-en>3PRO TV — Semiconductor Trilogy Series</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=QEeoHddvE6Q" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/QEeoHddvE6Q/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">압권</span><h3>"일본, 기술력의 함정에 빠지다"</h3><p class="src">3PRO TV · 반도체 삼국지 시리즈</p></div></a>
     <a href="https://www.youtube.com/watch?v=ehpPfpj9Fi4" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ehpPfpj9Fi4/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">압권</span><h3>"가진 건 기술뿐인 한국, 반도체 신화는 이어질까?" (3부 1화)</h3><p class="src">3PRO TV · 반도체 삼국지 시리즈</p></div></a>
@@ -501,28 +493,28 @@ footer a:hover{color:var(--acc)}
     <a href="https://www.youtube.com/watch?v=L_qNmN7W9Hg" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/L_qNmN7W9Hg/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">압권</span><h3>"삼성전자는 '기회'를 잡을까?" (반도체 특집 2부)</h3><p class="src">3PRO TV</p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>삼프로TV 언더스탠딩</span><span data-en>3PRO TV Understanding</span><span data-cn>3PRO TV 理解</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>삼프로TV 언더스탠딩</span><span data-en>3PRO TV Understanding</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=Q6TMoAGXLcc" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/Q6TMoAGXLcc/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">언더스탠딩</span><h3>"GPU 26만장보다 이게 훨씬 중요합니다" (1부)</h3><p class="src">삼프로TV 언더스탠딩</p><p class="dt">2025.12.18</p></div></a>
     <a href="https://www.youtube.com/watch?v=MqC5lTdsnPQ" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/MqC5lTdsnPQ/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">언더스탠딩</span><h3>"한국형 AI 지금 안 하면 난리납니다" (2부)</h3><p class="src">삼프로TV 언더스탠딩</p><p class="dt">2025.12.18</p></div></a>
     <a href="https://www.youtube.com/watch?v=j-ejewAosGk" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/j-ejewAosGk/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">언더스탠딩</span><h3>"중국 HBM 턱밑까지 왔다, 긴장하는 한국 반도체"</h3><p class="src">삼프로TV 언더스탠딩</p><p class="dt">2026.05.29</p></div></a>
-    <a href="https://apps.3protv.com/episode/view/42059" target="_blank" class="mc fu"><span class="badge b-youtube">언더스탠딩</span><h3><span data-ko>삼프로TV 언더스탠딩 출연</span><span data-en>3PRO TV Understanding Appearance</span><span data-cn>3PRO TV 理解 出演</span></h3><p class="src">3PRO TV</p></a>
+    <a href="https://apps.3protv.com/episode/view/42059" target="_blank" class="mc fu"><span class="badge b-youtube">언더스탠딩</span><h3><span data-ko>삼프로TV 언더스탠딩 출연</span><span data-en>3PRO TV Understanding Appearance</span></h3><p class="src">3PRO TV</p></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>과학을보다 · 영화를보다 (보다 채널)</span><span data-en>Seeing Science · Seeing Movies (BODA)</span><span data-cn>科学を見る · 电影を見る（BODA频道）</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>과학을보다 · 영화를보다 (보다 채널)</span><span data-en>Seeing Science · Seeing Movies (BODA)</span></h4>
   <div class="mg">
-    <a href="https://www.youtube.com/watch?v=15HfoOom0S4" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/15HfoOom0S4/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.172 — "전 세계가 한국 반도체 기술에 난리난 이유"</h3><p class="src"><span data-ko>보다 채널 (MC 정영진) · 레귤러 패널</span><span data-en>BODA Channel (MC Jung Youngjin) · Regular Panel</span><span data-cn>BODA频道 · 固定嘉宾</span></p></div></a>
+    <a href="https://www.youtube.com/watch?v=15HfoOom0S4" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/15HfoOom0S4/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.172 — "전 세계가 한국 반도체 기술에 난리난 이유"</h3><p class="src"><span data-ko>보다 채널 (MC 정영진) · 레귤러 패널</span><span data-en>BODA Channel (MC Jung Youngjin) · Regular Panel</span></p></div></a>
     <a href="https://www.youtube.com/watch?v=pvno8CVqcdk" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/pvno8CVqcdk/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>"심상치 않은 한국 반도체 시장, 앞으로 어떻게 될까?"</h3><p class="src">보다 BODA</p><p class="dt">2026.07.03</p></div></a>
     <a href="https://www.youtube.com/watch?v=16utVc0yExQ" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/16utVc0yExQ/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>"미친 속도로 추격하는 중국 반도체가 무서운 진짜 이유"</h3><p class="src">보다 BODA</p><p class="dt">2026.07.10</p></div></a>
-    <a href="https://www.youtube.com/watch?v=rW625zu_PpQ" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/rW625zu_PpQ/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.171 — "기억을 조작하는 기술"</h3><p class="src"><span data-ko>보다 채널 · 레귤러 패널</span><span data-en>BODA · Regular Panel</span><span data-cn>BODA · 固定嘉宾</span></p></div></a>
-    <a href="https://www.youtube.com/watch?v=n3X-pH-DSUg" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/n3X-pH-DSUg/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.133 — "우주를 통째로 회전시키는 힘"</h3><p class="src"><span data-ko>보다 채널 · 레귤러 패널</span><span data-en>BODA · Regular Panel</span><span data-cn>BODA · 固定嘉宾</span></p></div></a>
-    <a href="https://www.youtube.com/watch?v=ZJx4l_Xi6Gs" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ZJx4l_Xi6Gs/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.131 — "인류의 문명을 발전시킨 위대한 물질들"</h3><p class="src"><span data-ko>보다 채널 · 레귤러 패널</span><span data-en>BODA · Regular Panel</span><span data-cn>BODA · 固定嘉宾</span></p></div></a>
-    <a href="https://www.youtube.com/watch?v=4cWnII0YO6E" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/4cWnII0YO6E/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">영화를보다</span><h3>EP.30 — "인류 역사 최초로 인간의 맞은편에 선 존재의 등장"</h3><p class="src"><span data-ko>보다 채널 · 영화를보다</span><span data-en>BODA · Seeing Movies</span><span data-cn>BODA · 电影を見る</span></p></div></a>
-    <a href="https://www.youtube.com/watch?v=6TqD2UNEiEI" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/6TqD2UNEiEI/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">콜라보다</span><h3><span data-ko>"심장을 바쳐버린 역사학자 &amp; 과학자의 진격의 거인 심층 리뷰" (1부)</span><span data-en>"Attack on Titan In-Depth Review by Historian &amp; Scientist" (Part 1)</span><span data-cn>"献出心脏的历史学家与科学家的进击的巨人深度评论"（第1部）</span></h3><p class="src"><span data-ko>콜라보다 (곽민수 × 권석준)</span><span data-en>Collaboda (Kwak Minsu × S. J. Kwon)</span><span data-cn>Collaboda（郭民秀 × 权锡俊）</span></p></div></a>
-    <a href="https://www.youtube.com/watch?v=ynIcH2jP7go" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ynIcH2jP7go/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">콜라보다</span><h3><span data-ko>"인류가 영원히 전쟁을 끝낼 수 없는 이유" (진격의 거인 최종 리뷰, 2부)</span><span data-en>"Why Humanity Can Never End War" (Attack on Titan Final Review)</span><span data-cn>"人类永远无法结束战争的原因"（进击的巨人最终评论）</span></h3><p class="src"><span data-ko>콜라보다 (곽민수 × 권석준)</span><span data-en>Collaboda (Kwak Minsu × S. J. Kwon)</span><span data-cn>Collaboda（郭民秀 × 权锡俊）</span></p></div></a>
+    <a href="https://www.youtube.com/watch?v=rW625zu_PpQ" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/rW625zu_PpQ/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.171 — "기억을 조작하는 기술"</h3><p class="src"><span data-ko>보다 채널 · 레귤러 패널</span><span data-en>BODA · Regular Panel</span></p></div></a>
+    <a href="https://www.youtube.com/watch?v=n3X-pH-DSUg" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/n3X-pH-DSUg/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.133 — "우주를 통째로 회전시키는 힘"</h3><p class="src"><span data-ko>보다 채널 · 레귤러 패널</span><span data-en>BODA · Regular Panel</span></p></div></a>
+    <a href="https://www.youtube.com/watch?v=ZJx4l_Xi6Gs" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ZJx4l_Xi6Gs/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.131 — "인류의 문명을 발전시킨 위대한 물질들"</h3><p class="src"><span data-ko>보다 채널 · 레귤러 패널</span><span data-en>BODA · Regular Panel</span></p></div></a>
+    <a href="https://www.youtube.com/watch?v=4cWnII0YO6E" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/4cWnII0YO6E/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">영화를보다</span><h3>EP.30 — "인류 역사 최초로 인간의 맞은편에 선 존재의 등장"</h3><p class="src"><span data-ko>보다 채널 · 영화를보다</span><span data-en>BODA · Seeing Movies</span></p></div></a>
+    <a href="https://www.youtube.com/watch?v=6TqD2UNEiEI" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/6TqD2UNEiEI/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">콜라보다</span><h3><span data-ko>"심장을 바쳐버린 역사학자 &amp; 과학자의 진격의 거인 심층 리뷰" (1부)</span><span data-en>"Attack on Titan In-Depth Review by Historian &amp; Scientist" (Part 1)</span></h3><p class="src"><span data-ko>콜라보다 (곽민수 × 권석준)</span><span data-en>Collaboda (Kwak Minsu × S. J. Kwon)</span></p></div></a>
+    <a href="https://www.youtube.com/watch?v=ynIcH2jP7go" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ynIcH2jP7go/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">콜라보다</span><h3><span data-ko>"인류가 영원히 전쟁을 끝낼 수 없는 이유" (진격의 거인 최종 리뷰, 2부)</span><span data-en>"Why Humanity Can Never End War" (Attack on Titan Final Review)</span></h3><p class="src"><span data-ko>콜라보다 (곽민수 × 권석준)</span><span data-en>Collaboda (Kwak Minsu × S. J. Kwon)</span></p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>SBS 교양이를 부탁해 (지식뉴스)</span><span data-en>SBS Knowledge News</span><span data-cn>SBS 知识新闻</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>SBS 교양이를 부탁해 (지식뉴스)</span><span data-en>SBS Knowledge News</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=WtRnV4r1fb8" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/WtRnV4r1fb8/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>[전격공개] 중국 AI 반도체 산업 탐방기 — "D램 절대 뺏기면 안 됩니다"</h3><p class="src">SBS 교양이를 부탁해</p><p class="dt">2026.07.09</p></div></a>
     <a href="https://www.youtube.com/watch?v=hub678mPgjY" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/hub678mPgjY/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>국내 최고 반도체 석학의 경고: "여기서 밀리면, 한국의 미래는 끝납니다"</h3><p class="src">SBS 교양이를 부탁해</p><p class="dt">2026.07.10</p></div></a>
@@ -530,26 +522,26 @@ footer a:hover{color:var(--acc)}
     <a href="https://www.youtube.com/watch?v=ucPfJWDCdpE" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ucPfJWDCdpE/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>"삼성·하닉만 유리하다? 착각하면 곤란합니다" — 메모리값 폭등과 중국의 기회</h3><p class="src">SBS 교양이를 부탁해</p><p class="dt">2026.05.27</p></div></a>
     <a href="https://www.youtube.com/watch?v=WRPSnRZ0rcw" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/WRPSnRZ0rcw/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>"지금은 을이 갑이 된 슈퍼사이클" — TSMC도 못 하는 걸 삼성전자가 해낼까?</h3><p class="src">SBS 교양이를 부탁해</p><p class="dt">2026.04.10</p></div></a>
     <a href="https://www.youtube.com/watch?v=U4SA66KrsOw" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/U4SA66KrsOw/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>"도저히 못 구해" — AI 메모리 가격 또 폭등</h3><p class="src">SBS 교양이를 부탁해</p><p class="dt">2025.01</p></div></a>
-    <a href="https://www.youtube.com/shorts/C96dzkKqhcQ" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/C96dzkKqhcQ/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>SBS 교양이를 부탁해 (Shorts)</h3><p class="src">SBS YouTube Shorts</p><p class="dt"><span data-ko>반도체 기술 대중화 출연</span><span data-en>Semiconductor technology popularization appearance</span><span data-cn>半导体技术科普出演</span></p></div></a>
+    <a href="https://www.youtube.com/shorts/C96dzkKqhcQ" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/C96dzkKqhcQ/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>SBS 교양이를 부탁해 (Shorts)</h3><p class="src">SBS YouTube Shorts</p><p class="dt"><span data-ko>반도체 기술 대중화 출연</span><span data-en>Semiconductor technology popularization appearance</span></p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>정형돈의 제목없음TV</span><span data-en>Jung Hyung-don's Untitled TV</span><span data-cn>郑亨敦的无题TV</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>정형돈의 제목없음TV</span><span data-en>Jung Hyung-don's Untitled TV</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=4hqnMnj7ChY" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/4hqnMnj7ChY/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">정형돈TV</span><h3>"삼성·하이닉스만 보면 놓칩니다" — 반도체 전쟁과 ASML의 진짜 중요성 (통합본)</h3><p class="src">정형돈의 제목없음TV</p><p class="dt">2026.10.21</p></div></a>
     <a href="https://www.youtube.com/watch?v=hlXXO97_NsI" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/hlXXO97_NsI/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">정형돈TV</span><h3>"시그널 보고 빨리 던지세요" — 중국 반도체 위기상황과 AI 버블 (2부)</h3><p class="src">정형돈의 제목없음TV</p><p class="dt">2026.09.11</p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>강연 · 포럼</span><span data-en>Lectures &amp; Forums</span><span data-cn>讲座·论坛</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>강연 · 포럼</span><span data-en>Lectures &amp; Forums</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=dSnXNkrHDh0" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/dSnXNkrHDh0/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">최종현학술원</span><h3>[과학혁신 특별강연] 차세대 반도체 기술과 미래</h3><p class="src">최종현학술원 Chey Institute</p><p class="dt">2023.04</p></div></a>
     <a href="https://www.youtube.com/watch?v=EaFdThWZZ5Q" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/EaFdThWZZ5Q/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">SBS D FORUM</span><h3>[SBS × 그랜드 퀘스트] 세션6 — 옹스트롬 미터 시대 반도체 기술</h3><p class="src">SBS D FORUM</p><p class="dt">2025.06</p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>기타 유튜브</span><span data-en>Other YouTube</span><span data-cn>其他YouTube</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>기타 유튜브</span><span data-en>Other YouTube</span></h4>
   <div class="mg">
-    <a href="https://www.youtube.com/watch?v=519bRZn15ro" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/519bRZn15ro/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">Special</span><h3><span data-ko>"지구에 인간이 계속 살아야만 하는 이유" (베르나르 베르베르 × 권석준)</span><span data-en>"Why Humans Must Keep Living on Earth" (Bernard Werber × S. J. Kwon)</span><span data-cn>"人类必须继续生活在地球上的理由"（贝尔纳·韦伯 × 权锡俊）</span></h3><p class="src"><span data-ko>베르나르 베르베르 인터뷰</span><span data-en>Bernard Werber Interview</span><span data-cn>贝尔纳·韦伯访谈</span></p></div></a>
+    <a href="https://www.youtube.com/watch?v=519bRZn15ro" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/519bRZn15ro/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">Special</span><h3><span data-ko>"지구에 인간이 계속 살아야만 하는 이유" (베르나르 베르베르 × 권석준)</span><span data-en>"Why Humans Must Keep Living on Earth" (Bernard Werber × S. J. Kwon)</span></h3><p class="src"><span data-ko>베르나르 베르베르 인터뷰</span><span data-en>Bernard Werber Interview</span></p></div></a>
     <a href="https://www.youtube.com/watch?v=ndL7V4sgjJM" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ndL7V4sgjJM/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">YouTube</span><h3>"H200 노땡큐한 중국, 믿는 구석이 있습니다"</h3><p class="src">MBC 손에잡히는경제</p><p class="dt">2025.12.30</p></div></a>
-    <a href="https://www.youtube.com/watch?v=7C6DLu2ycE0" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/7C6DLu2ycE0/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">YouTube</span><h3><span data-ko>헤럴드 기업포럼 2025 강연 — AI 반도체 산업 재구성</span><span data-en>Herald Corporate Forum 2025 — AI Semiconductor Industry Restructuring</span><span data-cn>先驱报企业论坛2025 — AI半导体产业重构</span></h3><p class="src">Herald Corporation</p><p class="dt">2025</p></div></a>
+    <a href="https://www.youtube.com/watch?v=7C6DLu2ycE0" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/7C6DLu2ycE0/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">YouTube</span><h3><span data-ko>헤럴드 기업포럼 2025 강연 — AI 반도체 산업 재구성</span><span data-en>Herald Corporate Forum 2025 — AI Semiconductor Industry Restructuring</span></h3><p class="src">Herald Corporation</p><p class="dt">2025</p></div></a>
     <a href="https://www.youtube.com/watch?v=3oozJssFCxY" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/3oozJssFCxY/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">어썸코리아</span><h3>"미국이 한국 반도체를 절대 못 이기는 이유" — 국경없는 클래스 EP.12 (1부)</h3><p class="src">어썸코리아</p><p class="dt">2026.05.23</p></div></a>
     <a href="https://www.youtube.com/watch?v=rRj-JV9T4Io" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/rRj-JV9T4Io/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">어썸코리아</span><h3>"한국산 아니면 안돼요" 전세계가 한국 반도체에 매달리는 이유 — EP.13 (2부)</h3><p class="src">어썸코리아</p><p class="dt">2026</p></div></a>
     <a href="https://www.youtube.com/watch?v=YMy7TpNM1K0" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/YMy7TpNM1K0/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">어썸코리아</span><h3>"이제 미국도 못 꺾습니다" — 국경없는 클래스 반도체 모아보기 (통합본)</h3><p class="src">어썸코리아</p><p class="dt">2026.07.30</p></div></a>
@@ -559,11 +551,11 @@ footer a:hover{color:var(--acc)}
     <!-- 신규 유튜브 영상 추가 -->
   </div>
 
-  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>칼럼/기고</span><span data-en>Columns/Articles</span><span data-cn>专栏/撰稿</span></h3>
+  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>칼럼/기고</span><span data-en>Columns/Articles</span></h3>
   <div class="arch-panel fu">
     <div class="arch-head">
-      <h4><span data-ko>한국일보 연재 칼럼 [아침을 열며] — 전체 아카이브</span><span data-en>Hankook Ilbo Monthly Column — Complete Archive</span><span data-cn>韩国日报专栏连载 — 完整存档</span></h4>
-      <p><span data-ko>2025년 2월부터 매월 연재 중 · 총 23편</span><span data-en>Monthly since February 2025 · 23 columns</span><span data-cn>自2025年2月起每月连载 · 共23篇</span> · <a href="https://www.hankookilbo.com/news/collect/S-SERIESCOLUMN-1173-503" target="_blank"><span data-ko>연재 페이지 ↗</span><span data-en>Series page ↗</span><span data-cn>连载页面 ↗</span></a></p>
+      <h4><span data-ko>한국일보 연재 칼럼 [아침을 열며] — 전체 아카이브</span><span data-en>Hankook Ilbo Monthly Column — Complete Archive</span></h4>
+      <p><span data-ko>2025년 2월부터 매월 연재 중 · 총 23편</span><span data-en>Monthly since February 2025 · 23 columns</span> · <a href="https://www.hankookilbo.com/news/collect/S-SERIESCOLUMN-1173-503" target="_blank"><span data-ko>연재 페이지 ↗</span><span data-en>Series page ↗</span></a></p>
     </div>
     <div class="arch">
       <a class="arch-item" href="https://www.hankookilbo.com/news/article/A2026120209460004114" target="_blank"><span class="arch-d">2026.12.03</span><span class="arch-t">한국 반도체, 다른 치킨게임을 준비할 시점</span></a>
@@ -592,20 +584,20 @@ footer a:hover{color:var(--acc)}
     </div>
   </div>
   <div class="mg">
-    <a href="https://crossroads.apctp.org/webzn/235/view.do" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3><span data-ko>CROSSROADS (APCTP) — "양자컴퓨터는 비트코인을 깰 수 있을까?" (1)</span><span data-en>CROSSROADS (APCTP) — "Can Quantum Computers Break Bitcoin?" (1)</span><span data-cn>CROSSROADS (APCTP) — "量子计算机能破解比特币吗？" (1)</span></h3><p class="src"><span data-ko>아시아태평양이론물리센터 CROSSROADS</span><span data-en>Asia Pacific Center for Theoretical Physics CROSSROADS</span><span data-cn>亚太理论物理中心 CROSSROADS</span></p><p class="dt">2025</p></a>
-    <a href="https://crossroads.apctp.org/cop/bbs/000000000000/selectArticleDetail.do?nttId=4234" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3><span data-ko>CROSSROADS (APCTP) — "양자컴퓨터는 비트코인을 깰 수 있을까?" (2)</span><span data-en>CROSSROADS (APCTP) — "Can Quantum Computers Break Bitcoin?" (2)</span><span data-cn>CROSSROADS (APCTP) — "量子计算机能破解比特币吗？" (2)</span></h3><p class="src"><span data-ko>아시아태평양이론물리센터 CROSSROADS</span><span data-en>Asia Pacific Center for Theoretical Physics CROSSROADS</span><span data-cn>亚太理论物理中心 CROSSROADS</span></p><p class="dt">2025</p></a>
+    <a href="https://crossroads.apctp.org/webzn/235/view.do" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3><span data-ko>CROSSROADS (APCTP) — "양자컴퓨터는 비트코인을 깰 수 있을까?" (1)</span><span data-en>CROSSROADS (APCTP) — "Can Quantum Computers Break Bitcoin?" (1)</span></h3><p class="src"><span data-ko>아시아태평양이론물리센터 CROSSROADS</span><span data-en>Asia Pacific Center for Theoretical Physics CROSSROADS</span></p><p class="dt">2025</p></a>
+    <a href="https://crossroads.apctp.org/cop/bbs/000000000000/selectArticleDetail.do?nttId=4234" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3><span data-ko>CROSSROADS (APCTP) — "양자컴퓨터는 비트코인을 깰 수 있을까?" (2)</span><span data-en>CROSSROADS (APCTP) — "Can Quantum Computers Break Bitcoin?" (2)</span></h3><p class="src"><span data-ko>아시아태평양이론물리센터 CROSSROADS</span><span data-en>Asia Pacific Center for Theoretical Physics CROSSROADS</span></p><p class="dt">2025</p></a>
     <a href="https://horizon.kias.re.kr/29873/" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3>Horizon (고등과학원) — "물리 기반 신경망(PINN)이란 무엇인가"</h3><p class="src">고등과학원 Horizon</p><p class="dt">2024</p></a>
     <a href="https://horizon.kias.re.kr/30065/" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3>Horizon (고등과학원) — "PINN의 한계"</h3><p class="src">고등과학원 Horizon</p><p class="dt">2024</p></a>
     <a href="https://horizon.kias.re.kr/12112/" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3>Horizon (고등과학원) — "패턴의 과학 [1]: 패턴의 자기닮음꼴과 프랙탈 차원"</h3><p class="src">고등과학원 Horizon</p><p class="dt">2023</p></a>
     <a href="https://horizon.kias.re.kr/12415/" target="_blank" class="mc fu"><span class="badge b-column">Academic</span><h3>Horizon (고등과학원) — "패턴의 과학 [2]: 패턴의 정보량과 엔트로피"</h3><p class="src">고등과학원 Horizon</p><p class="dt">2023</p></a>
-    <a href="http://www.firenzedt.com/news/articleView.html?idxno=10059" target="_blank" class="mc fu"><span class="badge b-column">Column Series</span><h3><span data-ko>피렌체의 식탁 — "권석준의 반도체 전쟁" 4부작 연재</span><span data-en>Firenze Table — "Kwon's Semiconductor War" 4-Part Series</span><span data-cn>佛罗伦萨餐桌 — "权锡俊的半导体战争" 4部连载</span></h3><p class="src">Medici Media · 피렌체의 식탁</p><p class="dt">2020</p></a>
-    <a href="http://www.firenzedt.com/news/articleView.html?idxno=22288" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "반도체 칩4동맹과 미국의 패권"</span><span data-en>Firenze Table — "Chip4 Alliance and US Hegemony"</span><span data-cn>佛罗伦萨餐桌 — "芯片4联盟与美国霸权"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2022.05</p></a>
-    <a href="http://www.firenzedt.com/news/articleView.html?idxno=23800" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "미국의 대중 반도체 '전방위 봉쇄', 통할까?"</span><span data-en>Firenze Table — "Will the US Full-Scale Semiconductor Blockade Work?"</span><span data-cn>佛罗伦萨餐桌 — "美国对中半导体全面封锁能奏效吗？"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2022.09</p></a>
-    <a href="http://www.firenzedt.com/news/articleView.html?idxno=24324" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "미국 '2022 국가안보전략'과 반도체 전쟁"</span><span data-en>Firenze Table — "US 2022 National Security Strategy and the Chip War"</span><span data-cn>佛罗伦萨餐桌 — "美国2022国家安全战略与半导体战争"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2022.10</p></a>
-    <a href="http://www.firenzedt.com/news/articleView.html?idxno=25270" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "글로벌 반도체 산업 '세계화 시대'의 종언"</span><span data-en>Firenze Table — "End of the Globalization Era in Semiconductor Industry"</span><span data-cn>佛罗伦萨餐桌 — "全球半导体产业'全球化时代'的终结"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2022.12</p></a>
-    <a href="http://www.firenzedt.com/news/articleView.html?idxno=26284" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "대미 '반도체 협상'에서 꼭 필요한 세 가지"</span><span data-en>Firenze Table — "Three Essentials in Semiconductor Negotiations with the US"</span><span data-cn>佛罗伦萨餐桌 — "对美半导体谈判中的三大要素"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2023.03</p></a>
-    <a href="http://www.firenzedt.com/news/articleView.html?idxno=28109" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "'국가 전략기술' 12개로 명량의 바다를 넘을 각오"</span><span data-en>Firenze Table — "12 National Strategic Technologies to Navigate Stormy Seas"</span><span data-cn>佛罗伦萨餐桌 — "以12项国家战略技术跨越风浪"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2023.07</p></a>
-    <a href="http://www.firenzedt.com/news/articleView.html?idxno=28240" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "한국 반도체 산업의 위험 분산 전략"</span><span data-en>Firenze Table — "Risk Diversification Strategy for Korea's Semiconductor Industry"</span><span data-cn>佛罗伦萨餐桌 — "韩国半导体产业的风险分散战略"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2023.07</p></a>
+    <a href="http://www.firenzedt.com/news/articleView.html?idxno=10059" target="_blank" class="mc fu"><span class="badge b-column">Column Series</span><h3><span data-ko>피렌체의 식탁 — "권석준의 반도체 전쟁" 4부작 연재</span><span data-en>Firenze Table — "Kwon's Semiconductor War" 4-Part Series</span></h3><p class="src">Medici Media · 피렌체의 식탁</p><p class="dt">2020</p></a>
+    <a href="http://www.firenzedt.com/news/articleView.html?idxno=22288" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "반도체 칩4동맹과 미국의 패권"</span><span data-en>Firenze Table — "Chip4 Alliance and US Hegemony"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2022.05</p></a>
+    <a href="http://www.firenzedt.com/news/articleView.html?idxno=23800" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "미국의 대중 반도체 '전방위 봉쇄', 통할까?"</span><span data-en>Firenze Table — "Will the US Full-Scale Semiconductor Blockade Work?"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2022.09</p></a>
+    <a href="http://www.firenzedt.com/news/articleView.html?idxno=24324" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "미국 '2022 국가안보전략'과 반도체 전쟁"</span><span data-en>Firenze Table — "US 2022 National Security Strategy and the Chip War"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2022.10</p></a>
+    <a href="http://www.firenzedt.com/news/articleView.html?idxno=25270" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "글로벌 반도체 산업 '세계화 시대'의 종언"</span><span data-en>Firenze Table — "End of the Globalization Era in Semiconductor Industry"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2022.12</p></a>
+    <a href="http://www.firenzedt.com/news/articleView.html?idxno=26284" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "대미 '반도체 협상'에서 꼭 필요한 세 가지"</span><span data-en>Firenze Table — "Three Essentials in Semiconductor Negotiations with the US"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2023.03</p></a>
+    <a href="http://www.firenzedt.com/news/articleView.html?idxno=28109" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "'국가 전략기술' 12개로 명량의 바다를 넘을 각오"</span><span data-en>Firenze Table — "12 National Strategic Technologies to Navigate Stormy Seas"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2023.07</p></a>
+    <a href="http://www.firenzedt.com/news/articleView.html?idxno=28240" target="_blank" class="mc fu"><span class="badge b-column">Column</span><h3><span data-ko>피렌체의 식탁 — "한국 반도체 산업의 위험 분산 전략"</span><span data-en>Firenze Table — "Risk Diversification Strategy for Korea's Semiconductor Industry"</span></h3><p class="src">피렌체의 식탁</p><p class="dt">2023.07</p></a>
 
     <!-- Seoul Review of Books Editorial Board Member Articles -->
     <a href="https://contents.premium.naver.com/seoulreviewofbooks/home/contents" target="_blank" class="mc fu"><span class="badge b-column" style="background:#e9d5ff;color:#6b21a8;">서울리뷰오브북스</span><h3>"패턴의 자동 완성이 주는 편안함과 쏠림" (1)</h3><p class="src">서울리뷰오브북스 편집위원 기고 · 네이버 프리미엄</p><p class="dt">2024.07.09</p></a>
@@ -616,9 +608,9 @@ footer a:hover{color:var(--acc)}
     <div class="mc fu"><span class="badge b-column" style="background:#e9d5ff;color:#6b21a8;">서울리뷰오브북스</span><h3>"인간의 지능은 AI로 가는 징검다리인가" (1~3)</h3><p class="src">서울리뷰오브북스 편집위원 기고 · 네이버 프리미엄 (3회 연재)</p><p class="dt">2025.09</p></div>
   </div>
 
-  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>언론 인터뷰</span><span data-en>Press Interviews</span><span data-cn>媒体采访</span></h3>
+  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>언론 인터뷰</span><span data-en>Press Interviews</span></h3>
   <div class="mg">
-    <a href="https://www.chosun.com/opinion/economic_focus/2026/03/15/NETTFAFQDZB6TM54LX36QTFTLE/" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3><span data-ko>조선일보 경제포커스 — "반도체 수퍼사이클 2년 더… 中, 10년내 기술 완전독립"</span><span data-en>Chosun Ilbo — "Semiconductor Supercycle 2 More Years… China to Achieve Full Tech Independence in 10 Years"</span><span data-cn>朝鲜日报 — "半导体超级周期还有2年… 中国10年内实现技术完全独立"</span></h3><p class="src"><span data-ko>조선일보</span><span data-en>Chosun Ilbo</span><span data-cn>朝鲜日报</span></p><p class="dt">2026.03</p></a>
+    <a href="https://www.chosun.com/opinion/economic_focus/2026/03/15/NETTFAFQDZB6TM54LX36QTFTLE/" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3><span data-ko>조선일보 경제포커스 — "반도체 수퍼사이클 2년 더… 中, 10년내 기술 완전독립"</span><span data-en>Chosun Ilbo — "Semiconductor Supercycle 2 More Years… China to Achieve Full Tech Independence in 10 Years"</span></h3><p class="src"><span data-ko>조선일보</span><span data-en>Chosun Ilbo</span></p><p class="dt">2026.03</p></a>
     <a href="https://www.joongang.co.kr/article/25348337" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3>중앙일보 안혜리의 직격인터뷰 — "빅 테크들, 하이에나처럼 우리 산업 데이터 노릴 것"</h3><p class="src">중앙일보</p><p class="dt">2025.07</p></a>
     <a href="https://www.joongang.co.kr/article/25383418" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3>중앙일보 2025 중앙포럼</h3><p class="src">중앙일보</p><p class="dt">2025.11</p></a>
     <a href="https://economychosun.com/site/data/html_dir/2025/06/27/2025062700012.html" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3>이코노미조선 — "대만 벤치마킹해 'K-반도체·AI 혁신 패키지' 신속 추진해야"</h3><p class="src">이코노미조선</p><p class="dt">2025.06</p></a>
@@ -631,24 +623,24 @@ footer a:hover{color:var(--acc)}
     <a href="https://v.daum.net/v/20250924162850571" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3>"AI 반도체 '삼각동맹' 균열조짐…완전히 다른 형태의 메모리 탄생 예고"</h3><p class="src">헤럴드경제</p><p class="dt">2025.09.24</p></a>
     <a href="https://www.yna.co.kr/view/AKR20241211085300008" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3>"내년 AI 붐 키워드는 분화…메모리칩도 HBM 이상 다변화 전망"</h3><p class="src">연합뉴스</p><p class="dt">2024.12.11</p></a>
     <a href="https://www.joongang.co.kr/article/25403728" target="_blank" class="mc fu"><span class="badge b-interview">Analysis</span><h3>HBM 다음엔 HBF 시대 온다, 삼전·하닉 아직 안 늦은 까닭</h3><p class="src">중앙일보</p><p class="dt">2026.01</p></a>
-    <a href="https://news.skhynix.co.kr/future-talents-class-ep5/" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3><span data-ko>SK하이닉스 뉴스룸 [미래인재 CLASS] — "기술 패권의 중심에 선 반도체, 경쟁력의 근간은 'AI 생태계'"</span><span data-en>SK hynix Newsroom [Future Talents CLASS] — "Semiconductors at the Center of Tech Hegemony"</span><span data-cn>SK海力士新闻室 — "站在技术霸权中心的半导体"</span></h3><p class="src"><span data-ko>SK하이닉스 뉴스룸</span><span data-en>SK hynix Newsroom</span><span data-cn>SK海力士新闻室</span></p><p class="dt">2026.10</p></a>
+    <a href="https://news.skhynix.co.kr/future-talents-class-ep5/" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3><span data-ko>SK하이닉스 뉴스룸 [미래인재 CLASS] — "기술 패권의 중심에 선 반도체, 경쟁력의 근간은 'AI 생태계'"</span><span data-en>SK hynix Newsroom [Future Talents CLASS] — "Semiconductors at the Center of Tech Hegemony"</span></h3><p class="src"><span data-ko>SK하이닉스 뉴스룸</span><span data-en>SK hynix Newsroom</span></p><p class="dt">2026.10</p></a>
     <a href="https://www.news1.kr/photos/6738919" target="_blank" class="mc fu"><span class="badge b-interview">Forum</span><h3>뉴스1 미래산업포럼(NFIF) 2024 — K-반도체가 살 길</h3><p class="src">뉴스1</p><p class="dt">2024.07.03</p></a>
-    <a href="https://v.daum.net/v/20221017171958541" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3><span data-ko>주간조선 — '반도체 삼국지' 저자 인터뷰: "韓, 중국서 출구 전략 준비할 때"</span><span data-en>Weekly Chosun — Author Interview: "Korea Must Prepare China Exit Strategy"</span><span data-cn>周刊朝鲜 — 作者专访："韩国应准备中国退出战略"</span></h3><p class="src">주간조선</p><p class="dt">2022.10</p></a>
+    <a href="https://v.daum.net/v/20221017171958541" target="_blank" class="mc fu"><span class="badge b-interview">Interview</span><h3><span data-ko>주간조선 — '반도체 삼국지' 저자 인터뷰: "韓, 중국서 출구 전략 준비할 때"</span><span data-en>Weekly Chosun — Author Interview: "Korea Must Prepare China Exit Strategy"</span></h3><p class="src">주간조선</p><p class="dt">2022.10</p></a>
   </div>
 
-  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>정책/학술</span><span data-en>Policy/Academic</span><span data-cn>政策/学术</span></h3>
+  <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);"><span data-ko>정책/학술</span><span data-en>Policy/Academic</span></h3>
   <div class="mg">
-    <a href="https://www.rand.org/pubs/research_reports/RRA2969-1.html" target="_blank" class="mc fu"><span class="badge b-policy">Policy Report</span><h3>RAND Corporation — Technology Innovation, Economic Growth, and Geopolitics: Policy Options for South Korea — A Policy Game</h3><p class="src"><span data-ko>RAND Research Report RR-A2969-1 · 최종현학술원 의뢰 · 공저</span><span data-en>RAND Research Report RR-A2969-1 · for the Chey Institute · co-author</span><span data-cn>RAND研究报告 RR-A2969-1 · 崔钟贤学术院委托 · 合著</span></p><p class="dt">2024</p></a>
-    <a href="https://zdnet.co.kr/view/?no=20241218190244" target="_blank" class="mc fu"><span class="badge b-policy">NAEK</span><h3><span data-ko>한국공학한림원 반도체특별위원회 2024 연구결과 — KSMC(한국형 공공 파운드리) 설립 제안</span><span data-en>NAEK Semiconductor Committee 2024 Report — Proposal for KSMC Public Foundry</span><span data-cn>韩国工学翰林院半导体特委2024研究成果 — KSMC公共代工厂设立提案</span></h3><p class="src"><span data-ko>한국공학한림원 반도체특위 · 보도: 지디넷코리아</span><span data-en>NAEK Semiconductor Special Committee · via ZDNet Korea</span><span data-cn>韩国工学翰林院 · 报道: ZDNet Korea</span></p><p class="dt">2024.12</p></a>
-    <a href="https://www.hankyung.com/article/2025121700641" target="_blank" class="mc fu"><span class="badge b-policy">NAEK</span><h3><span data-ko>한국공학한림원 2025 반도체특위 포럼 — AI 반도체 강국 도약 10대 과제</span><span data-en>NAEK 2025 Semiconductor Forum — 10 Tasks for AI Chip Leadership</span><span data-cn>韩国工学翰林院2025半导体特委论坛 — AI半导体强国十大课题</span></h3><p class="src"><span data-ko>한국공학한림원 반도체특위 · 보도: 한국경제</span><span data-en>NAEK Semiconductor Special Committee · via Hankyung</span><span data-cn>韩国工学翰林院 · 报道: 韩国经济</span></p><p class="dt">2025.12</p></a>
-    <a href="https://www.news1.kr/industry/general-industry/6370520" target="_blank" class="mc fu"><span class="badge b-policy">NAEK</span><h3><span data-ko>한국공학한림원 2026 반도체특위 포럼 — "K-반도체 골든타임 2~3년" 진단</span><span data-en>NAEK 2026 Semiconductor Forum — "2–3 Years of Golden Time Left for K-Semiconductors"</span><span data-cn>韩国工学翰林院2026半导体特委论坛 — "K半导体黄金时间仅剩2-3年"</span></h3><p class="src"><span data-ko>한국공학한림원 반도체특위 · 보도: 뉴스1</span><span data-en>NAEK Semiconductor Special Committee · via News1</span><span data-cn>韩国工学翰林院 · 报道: News1</span></p><p class="dt">2026.11</p></a>
-    <a href="https://kosti.or.kr/brd/board/212/L/menu/278?brdType=R&thisPage=1&bbsSn=5673&brdCodeValue=" target="_blank" class="mc fu"><span class="badge b-policy">Academic</span><h3>Trade & Security — <span data-ko>"미국 대선 이후의 글로벌 반도체 밸류체인 변동 방향 분석"</span><span data-en>"Analysis of Global Semiconductor Value Chain Changes After U.S. Election"</span><span data-cn>"美国大选后全球半导体价值链变动方向分析"</span></h3><p class="src"><span data-ko>무역안보관리원(KOSTI), Trade & Security Vol. 8</span><span data-en>KOSTI, Trade & Security Vol. 8</span><span data-cn>贸易安全管理院, Trade & Security Vol. 8</span></p><p class="dt">2024.12</p></a>
-    <a href="https://sicsarchive.skku.edu/#/search/si?all=1%7Ck%7Ca%7C%EA%B6%8C%EC%84%9D%EC%A4%80" target="_blank" class="mc fu"><span class="badge b-policy">Academic</span><h3><span data-ko>성균차이나브리프 — 중국 반도체 전략 분석</span><span data-en>SKKU China Brief — China Semiconductor Strategy Analysis</span><span data-cn>成均中国简报 — 中国半导体战略分析</span></h3><p class="src"><span data-ko>성균관대학교 성균중국연구원</span><span data-en>SKKU Institute of China Studies</span><span data-cn>成均馆大学成均中国研究院</span></p></a>
+    <a href="https://www.rand.org/pubs/research_reports/RRA2969-1.html" target="_blank" class="mc fu"><span class="badge b-policy">Policy Report</span><h3>RAND Corporation — Technology Innovation, Economic Growth, and Geopolitics: Policy Options for South Korea — A Policy Game</h3><p class="src"><span data-ko>RAND Research Report RR-A2969-1 · 최종현학술원 의뢰 · 공저</span><span data-en>RAND Research Report RR-A2969-1 · for the Chey Institute · co-author</span></p><p class="dt">2024</p></a>
+    <a href="https://zdnet.co.kr/view/?no=20241218190244" target="_blank" class="mc fu"><span class="badge b-policy">NAEK</span><h3><span data-ko>한국공학한림원 반도체특별위원회 2024 연구결과 — KSMC(한국형 공공 파운드리) 설립 제안</span><span data-en>NAEK Semiconductor Committee 2024 Report — Proposal for KSMC Public Foundry</span></h3><p class="src"><span data-ko>한국공학한림원 반도체특위 · 보도: 지디넷코리아</span><span data-en>NAEK Semiconductor Special Committee · via ZDNet Korea</span></p><p class="dt">2024.12</p></a>
+    <a href="https://www.hankyung.com/article/2025121700641" target="_blank" class="mc fu"><span class="badge b-policy">NAEK</span><h3><span data-ko>한국공학한림원 2025 반도체특위 포럼 — AI 반도체 강국 도약 10대 과제</span><span data-en>NAEK 2025 Semiconductor Forum — 10 Tasks for AI Chip Leadership</span></h3><p class="src"><span data-ko>한국공학한림원 반도체특위 · 보도: 한국경제</span><span data-en>NAEK Semiconductor Special Committee · via Hankyung</span></p><p class="dt">2025.12</p></a>
+    <a href="https://www.news1.kr/industry/general-industry/6370520" target="_blank" class="mc fu"><span class="badge b-policy">NAEK</span><h3><span data-ko>한국공학한림원 2026 반도체특위 포럼 — "K-반도체 골든타임 2~3년" 진단</span><span data-en>NAEK 2026 Semiconductor Forum — "2–3 Years of Golden Time Left for K-Semiconductors"</span></h3><p class="src"><span data-ko>한국공학한림원 반도체특위 · 보도: 뉴스1</span><span data-en>NAEK Semiconductor Special Committee · via News1</span></p><p class="dt">2026.11</p></a>
+    <a href="https://kosti.or.kr/brd/board/212/L/menu/278?brdType=R&thisPage=1&bbsSn=5673&brdCodeValue=" target="_blank" class="mc fu"><span class="badge b-policy">Academic</span><h3>Trade & Security — <span data-ko>"미국 대선 이후의 글로벌 반도체 밸류체인 변동 방향 분석"</span><span data-en>"Analysis of Global Semiconductor Value Chain Changes After U.S. Election"</span></h3><p class="src"><span data-ko>무역안보관리원(KOSTI), Trade & Security Vol. 8</span><span data-en>KOSTI, Trade & Security Vol. 8</span></p><p class="dt">2024.12</p></a>
+    <a href="https://sicsarchive.skku.edu/#/search/si?all=1%7Ck%7Ca%7C%EA%B6%8C%EC%84%9D%EC%A4%80" target="_blank" class="mc fu"><span class="badge b-policy">Academic</span><h3><span data-ko>성균차이나브리프 — 중국 반도체 전략 분석</span><span data-en>SKKU China Brief — China Semiconductor Strategy Analysis</span></h3><p class="src"><span data-ko>성균관대학교 성균중국연구원</span><span data-en>SKKU Institute of China Studies</span></p></a>
     <a href="https://www.ft.com/content/e56dd467-7a4d-437d-b7f8-f0ef2320b1ee" target="_blank" class="mc fu"><span class="badge b-policy">International</span><h3>Financial Times — "Top chipmakers warn AI-driven supply squeeze will worsen"</h3><p class="src">Financial Times</p><p class="dt">Jan 2026</p></a>
     <a href="https://www.ft.com/content/3cb37eb1-97e8-44d9-9fa4-ef2a5649da8e" target="_blank" class="mc fu"><span class="badge b-policy">International</span><h3>Financial Times — "How a 'zombie' chipmaker became Nvidia's vital AI ally"</h3><p class="src">Financial Times</p><p class="dt">2025</p></a>
     <div class="mc fu"><span class="badge b-policy">International</span><h3>Bloomberg — "How China Became a Threat to the US's Tech Leadership"</h3><p class="src">Bloomberg · Yahoo Finance</p><p class="dt">Oct 2022</p></div>
     <a href="https://www.globalasia.org/v17no4/focus/opportunities-await-if-china-is-shut-out-of-semiconductor-innovation_seok-joon-kwon" target="_blank" class="mc fu"><span class="badge b-policy">International</span><h3>Global Asia — "Opportunities Await If China Is Shut Out of Semiconductor Innovation"</h3><p class="src">Global Asia, Vol. 17 No. 4</p><p class="dt">Dec 2022</p></a>
-    <a href="https://samsungstf.org/ssrfPr/mobile/researcher/viewResearcher.do?idx=750" target="_blank" class="mc fu"><span class="badge b-policy">R&D</span><h3><span data-ko>삼성미래기술육성사업 선정 — 강상관 위상 결함 함유 나노 유기 격자 구현</span><span data-en>Samsung Future Technology — Correlated Topological Defect Nano-Organic Lattice</span><span data-cn>三星未来技术 — 强相关拓扑缺陷纳米有机晶格</span></h3><p class="src"><span data-ko>삼성미래기술육성사업 · 소재 분야</span><span data-en>Samsung Future Technology · Materials</span><span data-cn>三星未来技术育成事业 · 材料领域</span></p><p class="dt">2022</p></a>
+    <a href="https://samsungstf.org/ssrfPr/mobile/researcher/viewResearcher.do?idx=750" target="_blank" class="mc fu"><span class="badge b-policy">R&D</span><h3><span data-ko>삼성미래기술육성사업 선정 — 강상관 위상 결함 함유 나노 유기 격자 구현</span><span data-en>Samsung Future Technology — Correlated Topological Defect Nano-Organic Lattice</span></h3><p class="src"><span data-ko>삼성미래기술육성사업 · 소재 분야</span><span data-en>Samsung Future Technology · Materials</span></p><p class="dt">2022</p></a>
   </div>
 </div>
 </section>
@@ -656,19 +648,20 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== BOOKS ==================== -->
 <section id="books" class="alt-bg">
 <div class="si">
-  <div class="sl fu"><span data-ko>저서</span><span data-en>Books</span><span data-cn>著作</span></div>
-  <h2 class="st fu"><span data-ko>기술과 전략을 잇는 저술 활동</span><span data-en>Writings that Bridge Technology and Strategy</span><span data-cn>连接技术与战略的著述</span></h2>
-  <p class="ss fu"><span data-ko>베스트셀러 『반도체 삼국지』, 2024 세종도서 학술부문 선정 『차세대 반도체』, 2026년 신간 『차이나 반도체 라이징』을 포함한 6권의 저서.</span><span data-en>Author of six books, including the bestseller "Three Kingdoms of Semiconductor," the 2024 Sejong Book Award winner "Next Generation Semiconductor," and "China Semiconductor Rising" (April 2026).</span><span data-cn>著有6部作品，包括畅销书《半导体三国志》、2024年世宗图书学术奖获奖作品《新一代半导体》及2026年新书《中国半导体崛起》。</span></p>
+  <div class="sl fu"><span data-ko>저서</span><span data-en>Books</span></div>
+  <h2 class="st fu"><span data-ko>기술과 전략을 잇는 저술 활동</span><span data-en>Writings that Bridge Technology and Strategy</span></h2>
+  <p class="ss fu"><span data-ko>베스트셀러 『반도체 삼국지』, 2024 세종도서 학술부문 선정 『차세대 반도체』, 2026년 신간 『차이나 반도체 라이징』을 포함한 6권의 저서.</span><span data-en>Author of six books, including the bestseller "Three Kingdoms of Semiconductor," the 2024 Sejong Book Award winner "Next Generation Semiconductor," and "China Semiconductor Rising" (April 2026).</span></p>
   <div class="bg-grid">
     <div class="bc fu">
       <div class="bc-em">
         <img src="assets/book_samgukji.jpg" alt="반도체 삼국지 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <div style="display:none;font-size:3rem;">📘</div>
       </div>
-      <h3><span data-ko>반도체 삼국지</span><span data-en>Three Kingdoms of Semiconductor</span><span data-cn>半导体三国志</span></h3>
-      <div class="bsub"><span data-ko>뿌리와이파리, 2022 · 단독 저서</span><span data-en>Ppuriwa Ipari, 2022 · Solo Author</span><span data-cn>Ppuriwa Ipari出版社, 2022 · 独著</span></div>
-      <p><span data-ko>한·중·일 반도체 산업의 현황, 역사, 미래 구도를 기술전략적 관점에서 분석.</span><span data-en>Strategic analysis of Korea-China-Japan semiconductor dynamics.</span><span data-cn>从技术战略视角分析韩中日半导体产业的现状、历史与未来格局。</span></p>
-      <span class="bt bt-best"><span data-ko>베스트셀러</span><span data-en>Bestseller</span><span data-cn>畅销书</span></span>
+      <h3><span data-ko>반도체 삼국지</span><span data-en>Three Kingdoms of Semiconductor</span></h3>
+      <div class="bcn">半导体三国志</div>
+      <div class="bsub"><span data-ko>뿌리와이파리, 2022 · 단독 저서</span><span data-en>Ppuriwa Ipari, 2022 · Solo Author</span></div>
+      <p><span data-ko>한·중·일 반도체 산업의 현황, 역사, 미래 구도를 기술전략적 관점에서 분석.</span><span data-en>Strategic analysis of Korea-China-Japan semiconductor dynamics.</span></p>
+      <span class="bt bt-best"><span data-ko>베스트셀러</span><span data-en>Bestseller</span></span>
       <div class="hc-links" style="margin-top:1rem;justify-content:center;">
         <a href="https://product.kyobobook.co.kr/detail/S000062180066" target="_blank">교보문고</a>
         <a href="https://www.yes24.com/product/goods/114338366" target="_blank">YES24</a>
@@ -680,10 +673,11 @@ footer a:hover{color:var(--acc)}
         <img src="assets/book_nextgen.jpg" alt="차세대 반도체 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <div style="display:none;font-size:3rem;">📗</div>
       </div>
-      <h3><span data-ko>차세대 반도체</span><span data-en>Next Generation Semiconductor</span><span data-cn>新一代半导体</span></h3>
-      <div class="bsub"><span data-ko>플루토, 2023 · 공저 (석민구, 신창환)</span><span data-en>Pluto, 2023 · Co-authored</span><span data-cn>Pluto出版, 2023 · 合著</span></div>
-      <p><span data-ko>최종현학술원 웨비나 기반 차세대 반도체 기술·전략 종합서. 2024 세종도서 학술부문 선정.</span><span data-en>Comprehensive work on next-gen semiconductor tech & strategy. 2024 Sejong Book Award (Academic).</span><span data-cn>基于崔钟贤学术院研讨회的新一代半导体技术·战略综合著作。2024年世宗图书学术奖。</span></p>
-      <span class="bt bt-sj"><span data-ko>세종도서 선정</span><span data-en>Sejong Award</span><span data-cn>世宗图书奖</span></span>
+      <h3><span data-ko>차세대 반도체</span><span data-en>Next Generation Semiconductor</span></h3>
+      <div class="bcn">新一代半导体</div>
+      <div class="bsub"><span data-ko>플루토, 2023 · 공저 (석민구, 신창환)</span><span data-en>Pluto, 2023 · Co-authored</span></div>
+      <p><span data-ko>최종현학술원 웨비나 기반 차세대 반도체 기술·전략 종합서. 2024 세종도서 학술부문 선정.</span><span data-en>Comprehensive work on next-gen semiconductor tech & strategy. 2024 Sejong Book Award (Academic).</span></p>
+      <span class="bt bt-sj"><span data-ko>세종도서 선정</span><span data-en>Sejong Award</span></span>
       <div class="hc-links" style="margin-top:1rem;justify-content:center;">
         <a href="https://www.yes24.com/product/goods/119556685" target="_blank">YES24</a>
         <a href="https://store.kyobobook.co.kr/person/detail/1116109901" target="_blank">교보문고 저자</a>
@@ -694,9 +688,10 @@ footer a:hover{color:var(--acc)}
         <img src="assets/book_uschina.jpg" alt="미중 관계 레볼루션 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <div style="display:none;font-size:3rem;">📕</div>
       </div>
-      <h3><span data-ko>미중 관계 레볼루션</span><span data-en>Revolution of the US-China Relation</span><span data-cn>美中关系革命</span></h3>
-      <div class="bsub"><span data-ko>2025 · 공저</span><span data-en>2025 · Co-authored</span><span data-cn>2025 · 合著</span></div>
-      <p><span data-ko>미·중 기술 패권 경쟁의 구조적 분석과 한국의 전략적 포지셔닝.</span><span data-en>Structural analysis of US-China tech rivalry and Korea's strategic positioning.</span><span data-cn>美中技术霸权竞争的结构性分析与韩国的战略定位。</span></p>
+      <h3><span data-ko>미중 관계 레볼루션</span><span data-en>Revolution of the US-China Relation</span></h3>
+      <div class="bcn">美中关系革命</div>
+      <div class="bsub"><span data-ko>2025 · 공저</span><span data-en>2025 · Co-authored</span></div>
+      <p><span data-ko>미·중 기술 패권 경쟁의 구조적 분석과 한국의 전략적 포지셔닝.</span><span data-en>Structural analysis of US-China tech rivalry and Korea's strategic positioning.</span></p>
       <div class="hc-links" style="margin-top:1rem;justify-content:center;">
         <a href="https://mamoth.co.kr/product/미중-관계-레볼루션/26321/" target="_blank">맘모스 출판사</a>
       </div>
@@ -706,12 +701,13 @@ footer a:hover{color:var(--acc)}
         <img src="assets/book_china_rising_front.jpg" alt="차이나 반도체 라이징 표지" style="width:118px;height:176px;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(22,41,74,.22);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <div style="font-size:3rem;display:none;">📕</div>
       </div>
-      <h3><span data-ko>차이나 반도체 라이징</span><span data-en>China Semiconductor Rising</span><span data-cn>中国半导体崛起</span></h3>
-      <div class="bsub"><span data-ko>사이언스북스, 2026 · 단독 저서</span><span data-en>ScienceBooks, 2026 · Solo Author</span><span data-cn>ScienceBooks出版, 2026 · 独著</span></div>
-      <p><span data-ko>중국 반도체 산업의 부상과 글로벌 공급망 재편을 심층 분석한 최신작. 2026년 4월 출간.</span><span data-en>In-depth analysis of China's semiconductor rise and global supply chain restructuring. Published April 2026.</span><span data-cn>深入分析中国半导体产业崛起与全球供应链重构。2026年4月出版。</span></p>
-      <span class="bt bt-new"><span data-ko>신간 (2026.04)</span><span data-en>New (Apr 2026)</span><span data-cn>新书 (2026.04)</span></span>
+      <h3><span data-ko>차이나 반도체 라이징</span><span data-en>China Semiconductor Rising</span></h3>
+      <div class="bcn">中国半导体崛起</div>
+      <div class="bsub"><span data-ko>사이언스북스, 2026 · 단독 저서</span><span data-en>ScienceBooks, 2026 · Solo Author</span></div>
+      <p><span data-ko>중국 반도체 산업의 부상과 글로벌 공급망 재편을 심층 분석한 최신작. 2026년 4월 출간.</span><span data-en>In-depth analysis of China's semiconductor rise and global supply chain restructuring. Published April 2026.</span></p>
+      <span class="bt bt-new"><span data-ko>신간 (2026.04)</span><span data-en>New (Apr 2026)</span></span>
     </div>
-    <div class="bc fu"><div class="bc-em">📙</div><h3><span data-ko>호기심과 끈기 / 번역서 외</span><span data-en>Curiosity & Perseverance / Others</span><span data-cn>好奇心与毅力 / 译著等</span></h3><div class="bsub">2006, 2022</div><p><span data-ko>전자책 『호기심과 끈기』(2022), 번역서 『석유시대의 종말(Out of Gas)』(2006).</span><span data-en>E-book "Curiosity & Perseverance" (2022), translation of "Out of Gas" (2006).</span><span data-cn>电子书《好奇心与毅力》(2022)，译著《石油时代的终结》(2006)。</span></p></div>
+    <div class="bc fu"><div class="bc-em">📙</div><h3><span data-ko>호기심과 끈기 / 번역서 외</span><span data-en>Curiosity & Perseverance / Others</span></h3><div class="bsub">2006, 2022</div><p><span data-ko>전자책 『호기심과 끈기』(2022), 번역서 『석유시대의 종말(Out of Gas)』(2006).</span><span data-en>E-book "Curiosity & Perseverance" (2022), translation of "Out of Gas" (2006).</span></p></div>
   </div>
 </div>
 </section>
@@ -719,16 +715,16 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== RESEARCH ==================== -->
 <section id="research" class="dark">
 <div class="si">
-  <div class="sl fu"><span data-ko>연구 분야</span><span data-en>Research Areas</span><span data-cn>研究领域</span></div>
-  <h2 class="st fu"><span data-ko>연구 — SPMDL (Smart Process & Materials Design Lab)</span><span data-en>Research — SPMDL (Smart Process & Materials Design Lab)</span><span data-cn>研究 — SPMDL（智能工艺与材料设计实验室）</span></h2>
-  <p class="ss fu"><span data-ko>Samsung Electronics, SK Hynix, Saudi Aramco 등이 지원하는 연구 프로젝트와 정부(MSIT, MOTIE) 과제를 수행합니다.</span><span data-en>Research funded by Samsung Electronics, SK Hynix, Saudi Aramco, and Korean government (MSIT, MOTIE).</span><span data-cn>承担三星电子、SK海力士、沙特阿美及韩国政府（MSIT、MOTIE）资助的研究项目。</span></p>
+  <div class="sl fu"><span data-ko>연구 분야</span><span data-en>Research Areas</span></div>
+  <h2 class="st fu"><span data-ko>연구 — SPMDL (Smart Process & Materials Design Lab)</span><span data-en>Research — SPMDL (Smart Process & Materials Design Lab)</span></h2>
+  <p class="ss fu"><span data-ko>Samsung Electronics, SK Hynix, Saudi Aramco 등이 지원하는 연구 프로젝트와 정부(MSIT, MOTIE) 과제를 수행합니다.</span><span data-en>Research funded by Samsung Electronics, SK Hynix, Saudi Aramco, and Korean government (MSIT, MOTIE).</span></p>
   <div class="rg">
-    <div class="rc fu"><div class="rc-n">01</div><h3><span data-ko>차세대 반도체 소재·공정</span><span data-en>Next-Gen Semiconductor Materials & Process</span><span data-cn>新一代半导体材料与工艺</span></h3><p>EUV PR, Etching, CVD, ALD, ALE, Advanced Packaging</p></div>
-    <div class="rc fu"><div class="rc-n">02</div><h3><span data-ko>광 컴퓨팅 · 플라즈모닉스</span><span data-en>Optical Computing & Plasmonics</span><span data-cn>光计算与等离子体光子学</span></h3><p>Plasmonics, Optoelectronics, Photonic Devices, Metamaterials</p></div>
-    <div class="rc fu"><div class="rc-n">03</div><h3><span data-ko>신재생 에너지 소재 전산설계</span><span data-en>Computational Design of Energy Materials</span><span data-cn>可再生能源材料计算设计</span></h3><p>Perovskite Solar Cells, Electrochemical CO₂ Reduction</p></div>
-    <div class="rc fu"><div class="rc-n">04</div><h3><span data-ko>물리적 복제 불가 함수 (PUF)</span><span data-en>Physically Unclonable Functions (PUF)</span><span data-cn>物理不可克隆函数（PUF）</span></h3><p>Random Media Modeling, True Random Number Generators</p></div>
-    <div class="rc fu"><div class="rc-n">05</div><h3><span data-ko>AI 기반 소재·공정 최적화</span><span data-en>AI-Powered Materials Optimization</span><span data-cn>AI驱动的材料·工艺优化</span></h3><p>Physics-Informed Neural Networks (PINN), ML Fault Detection</p></div>
-    <div class="rc fu"><div class="rc-n">06</div><h3><span data-ko>첨단기술 산업 전략 개발</span><span data-en>Advanced Technology Industry Strategy</span><span data-cn>先进技术产业战略</span></h3><p>Semiconductor, AI, Energy, Quantum Computing Policy</p></div>
+    <div class="rc fu"><div class="rc-n">01</div><h3><span data-ko>차세대 반도체 소재·공정</span><span data-en>Next-Gen Semiconductor Materials & Process</span></h3><p>EUV PR, Etching, CVD, ALD, ALE, Advanced Packaging</p></div>
+    <div class="rc fu"><div class="rc-n">02</div><h3><span data-ko>광 컴퓨팅 · 플라즈모닉스</span><span data-en>Optical Computing & Plasmonics</span></h3><p>Plasmonics, Optoelectronics, Photonic Devices, Metamaterials</p></div>
+    <div class="rc fu"><div class="rc-n">03</div><h3><span data-ko>신재생 에너지 소재 전산설계</span><span data-en>Computational Design of Energy Materials</span></h3><p>Perovskite Solar Cells, Electrochemical CO₂ Reduction</p></div>
+    <div class="rc fu"><div class="rc-n">04</div><h3><span data-ko>물리적 복제 불가 함수 (PUF)</span><span data-en>Physically Unclonable Functions (PUF)</span></h3><p>Random Media Modeling, True Random Number Generators</p></div>
+    <div class="rc fu"><div class="rc-n">05</div><h3><span data-ko>AI 기반 소재·공정 최적화</span><span data-en>AI-Powered Materials Optimization</span></h3><p>Physics-Informed Neural Networks (PINN), ML Fault Detection</p></div>
+    <div class="rc fu"><div class="rc-n">06</div><h3><span data-ko>첨단기술 산업 전략 개발</span><span data-en>Advanced Technology Industry Strategy</span></h3><p>Semiconductor, AI, Energy, Quantum Computing Policy</p></div>
   </div>
 </div>
 </section>
@@ -736,29 +732,29 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== INTERACTIVE SIMULATORS ==================== -->
 <section id="simulators" class="dark">
 <div class="si">
-  <div class="sl fu"><span data-ko>인터랙티브 시뮬레이터</span><span data-en>Interactive Simulators</span><span data-cn>交互式模拟器</span></div>
-  <h2 class="st fu"><span data-ko>연구 기반 웹 시뮬레이터</span><span data-en>Research-Powered Web Simulators</span><span data-cn>基于研究的网页模拟器</span></h2>
-  <p class="ss fu"><span data-ko>SPMDL 연구실의 물리 모델과 산업·투자 분석 모형을 기반으로 구축한 웹 시뮬레이터입니다. 누구나 브라우저에서 바로 실행할 수 있습니다.</span><span data-en>Web simulators built on SPMDL physics models and industry &amp; investment analysis frameworks. Run directly in your browser — no installation required.</span><span data-cn>基于SPMDL物理模型及产业·投资分析模型构建的网页模拟器，可直接在浏览器中运行。</span></p>
+  <div class="sl fu"><span data-ko>인터랙티브 시뮬레이터</span><span data-en>Interactive Simulators</span></div>
+  <h2 class="st fu"><span data-ko>연구 기반 웹 시뮬레이터</span><span data-en>Research-Powered Web Simulators</span></h2>
+  <p class="ss fu"><span data-ko>SPMDL 연구실의 물리 모델과 산업·투자 분석 모형을 기반으로 구축한 웹 시뮬레이터입니다. 누구나 브라우저에서 바로 실행할 수 있습니다.</span><span data-en>Web simulators built on SPMDL physics models and industry &amp; investment analysis frameworks. Run directly in your browser — no installation required.</span></p>
   <div class="rg">
     <a href="https://aicapex.sjoonkwon.com/" target="_blank" class="rc fu" style="text-decoration:none;">
       <div class="rc-n" style="font-size:1.5rem;">📊</div>
-      <h3><span data-ko>빅테크 AI 투자 시뮬레이터</span><span data-en>Big Tech AI Capex Simulator</span><span data-cn>科技巨头AI投资模拟器</span></h3>
-      <p><span data-ko>MS·알파벳·아마존·메타의 2026년 7,000억 달러+ 설비투자 흐름 분석 · 주가·조달, 연산 배분, AI 밸류체인 시나리오 모형 3종 · aicapex.sjoonkwon.com</span><span data-en>Where Big Tech's $700B+ 2026 capex flows · three scenario models: funding &amp; equity, compute allocation, AI value chain · aicapex.sjoonkwon.com</span><span data-cn>微软·Alphabet·亚马逊·Meta 2026年7000亿美元+设备投资流向分析 · 三种情景模型</span></p>
+      <h3><span data-ko>빅테크 AI 투자 시뮬레이터</span><span data-en>Big Tech AI Capex Simulator</span></h3>
+      <p><span data-ko>MS·알파벳·아마존·메타의 2026년 7,000억 달러+ 설비투자 흐름 분석 · 주가·조달, 연산 배분, AI 밸류체인 시나리오 모형 3종 · aicapex.sjoonkwon.com</span><span data-en>Where Big Tech's $700B+ 2026 capex flows · three scenario models: funding &amp; equity, compute allocation, AI value chain · aicapex.sjoonkwon.com</span></p>
     </a>
     <a href="https://tandempvsimulator.streamlit.app/" target="_blank" class="rc fu" style="text-decoration:none;">
       <div class="rc-n" style="font-size:1.5rem;">☀️</div>
-      <h3><span data-ko>N-Junction Tandem PV Simulator</span><span data-en>N-Junction Tandem PV Simulator</span><span data-cn>N结串联太阳能电池模拟器</span></h3>
-      <p><span data-ko>ABX₃ 페로브스카이트 고용체 + 다중소재 탠덤 태양전지 설계 · ML 밴드갭 예측 · 47,916개 조성 DB · 안정성 제약 최적화</span><span data-en>ABX₃ perovskite solid solution + multi-material tandem PV design · ML bandgap prediction · 47,916 composition DB · stability-constrained optimization</span><span data-cn>ABX₃钙钛矿固溶体+多材料串联光伏设计 · ML带隙预测 · 47,916组成数据库 · 稳定性约束优化</span></p>
+      <h3><span data-ko>N-Junction Tandem PV Simulator</span><span data-en>N-Junction Tandem PV Simulator</span></h3>
+      <p><span data-ko>ABX₃ 페로브스카이트 고용체 + 다중소재 탠덤 태양전지 설계 · ML 밴드갭 예측 · 47,916개 조성 DB · 안정성 제약 최적화</span><span data-en>ABX₃ perovskite solid solution + multi-material tandem PV design · ML bandgap prediction · 47,916 composition DB · stability-constrained optimization</span></p>
     </a>
     <a href="https://euv-simulator-v4-advanced.streamlit.app/" target="_blank" class="rc fu" style="text-decoration:none;">
       <div class="rc-n" style="font-size:1.5rem;">🔬</div>
-      <h3><span data-ko>EUV MOR-PR Stochastic Simulator</span><span data-en>EUV MOR-PR Stochastic Simulator</span><span data-cn>EUV MOR-PR随机模拟器</span></h3>
-      <p><span data-ko>Sn-Oxo 클러스터 노화 ODE + 확률론적 패터닝 · 13종 감광재 · RLS 트레이드오프 · 양자 shot noise 내재 모델</span><span data-en>Sn-Oxo cluster aging ODE + stochastic patterning · 13 photoresists · RLS trade-off · intrinsic quantum shot noise model</span><span data-cn>Sn-Oxo团簇老化ODE+随机图案化 · 13种光刻胶 · RLS权衡 · 内禀量子散粒噪声模型</span></p>
+      <h3><span data-ko>EUV MOR-PR Stochastic Simulator</span><span data-en>EUV MOR-PR Stochastic Simulator</span></h3>
+      <p><span data-ko>Sn-Oxo 클러스터 노화 ODE + 확률론적 패터닝 · 13종 감광재 · RLS 트레이드오프 · 양자 shot noise 내재 모델</span><span data-en>Sn-Oxo cluster aging ODE + stochastic patterning · 13 photoresists · RLS trade-off · intrinsic quantum shot noise model</span></p>
     </a>
     <a href="https://cesmdt5-nbypqfhlppsdeu7gc8w3vg.streamlit.app/" target="_blank" class="rc fu" style="text-decoration:none;">
       <div class="rc-n" style="font-size:1.5rem;">⚡</div>
-      <h3><span data-ko>AIDC 마이크로그리드 디지털 트윈 (CEMS DT5)</span><span data-en>AIDC Microgrid Digital Twin (CEMS DT5)</span><span data-cn>AIDC微电网数字孪生（CEMS DT5）</span></h3>
-      <p><span data-ko>100MW급 AI 데이터센터 · PV + 6-layer HESS + H₂ · AI-EMS 3-tier 제어 · 탄소·경제성·정책 시뮬레이션</span><span data-en>100MW-class AI datacenter · PV + 6-layer HESS + H₂ · AI-EMS 3-tier control · carbon, economics & policy simulation</span><span data-cn>100MW级AI数据中心 · PV+6层HESS+H₂ · AI-EMS三层控制 · 碳排放·经济性·政策模拟</span></p>
+      <h3><span data-ko>AIDC 마이크로그리드 디지털 트윈 (CEMS DT5)</span><span data-en>AIDC Microgrid Digital Twin (CEMS DT5)</span></h3>
+      <p><span data-ko>100MW급 AI 데이터센터 · PV + 6-layer HESS + H₂ · AI-EMS 3-tier 제어 · 탄소·경제성·정책 시뮬레이션</span><span data-en>100MW-class AI datacenter · PV + 6-layer HESS + H₂ · AI-EMS 3-tier control · carbon, economics & policy simulation</span></p>
     </a>
   </div>
 </div>
@@ -767,9 +763,9 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== PUBLICATIONS ==================== -->
 <section id="publications">
 <div class="si">
-  <div class="sl fu"><span data-ko>대표 논문</span><span data-en>Selected Publications</span><span data-cn>代表性论文</span></div>
-  <h2 class="st fu"><span data-ko>90편 이상의 국제 학술지 논문</span><span data-en>90+ Papers in Peer-Reviewed Journals</span><span data-cn>90余篇国际同行评审期刊论文</span></h2>
-  <p class="ss fu"><span data-ko>Science, Nature Electronics, Science Advances, Advanced Materials, JACS, Joule 등 최상위 저널에 주저자·교신저자로 게재.</span><span data-en>Leading/corresponding author publications in Science, Nature Electronics, Science Advances, Advanced Materials, JACS, Joule, and more.</span><span data-cn>以第一作者或通讯作者在Science、Nature Electronics、Science Advances、Advanced Materials、JACS、Joule等顶级期刊发表论文。</span></p>
+  <div class="sl fu"><span data-ko>대표 논문</span><span data-en>Selected Publications</span></div>
+  <h2 class="st fu"><span data-ko>90편 이상의 국제 학술지 논문</span><span data-en>90+ Papers in Peer-Reviewed Journals</span></h2>
+  <p class="ss fu"><span data-ko>Science, Nature Electronics, Science Advances, Advanced Materials, JACS, Joule 등 최상위 저널에 주저자·교신저자로 게재.</span><span data-en>Leading/corresponding author publications in Science, Nature Electronics, Science Advances, Advanced Materials, JACS, Joule, and more.</span></p>
   <div class="pl">
     <div class="pi fu">
       <div class="pj">Science</div>
@@ -850,7 +846,7 @@ footer a:hover{color:var(--acc)}
   <p style="margin-top:2rem;font-size:.82rem;color:var(--txt-m);">
     <span data-ko>* 교신저자 표시. 전체 논문 목록: </span>
     <span data-en>* Corresponding author. Full list: </span>
-    <span data-cn>* 通讯作者。完整论文列表：</span>
+    
     <a href="https://scholar.google.com/citations?user=WkNo59sAAAAJ&hl=en" target="_blank" style="color:var(--acc)">Google Scholar ↗</a>
   </p>
 </div>
@@ -859,17 +855,19 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== CAREER TIMELINE ==================== -->
 <section id="career" class="alt-bg">
 <div class="si">
-  <div class="sl fu"><span data-ko>경력</span><span data-en>Career</span><span data-cn>履历</span></div>
+  <div class="sl fu"><span data-ko>경력</span><span data-en>Career</span></div>
   <h2 class="st fu">SNU → MIT → KIST → SKKU</h2>
   <div class="tl">
-    <div class="ti fu"><div class="ty">2025–present</div><div class="tt"><span data-ko>성균관대학교 공과대학 부학장</span><span data-en>Associate Dean, School of Engineering, SKKU</span><span data-cn>成均馆大学工学院副院长</span></div></div>
-    <div class="ti fu"><div class="ty">2024–present</div><div class="tt"><span data-ko>성균관대학교 부교수</span><span data-en>Associate Professor, SKKU</span><span data-cn>成均馆大学副教授</span></div><div class="td"><span data-ko>화학공학부, 반도체융합공학과, 미래에너지공학과, SIEST, 양자정보공학과</span><span data-en>School of ChemE, Semiconductor Conv. Eng., Future Energy Eng., SIEST, Quantum Info. Eng.</span><span data-cn>化工学部、半导体融合工学科、未来能源工学科、SIEST、量子信息工学科</span></div></div>
-    <div class="ti fu"><div class="ty">2021–2024</div><div class="tt"><span data-ko>성균관대학교 조교수</span><span data-en>Assistant Professor, SKKU</span><span data-cn>成均馆大学助理教授</span></div></div>
-    <div class="ti fu"><div class="ty">2019–2021</div><div class="tt"><span data-ko>한국과학기술연구원(KIST) 책임연구원</span><span data-en>Principal Research Scientist, KIST</span><span data-cn>韩国科学技术研究院首席研究员</span></div><div class="td"><span data-ko>나노포토닉스연구센터 / UST 부교수 겸직</span><span data-en>Center for Nanophotonics / UST Assoc. Prof.</span><span data-cn>纳米光子学研究中心 / UST副教授兼任</span></div></div>
-    <div class="ti fu"><div class="ty">2014–2019</div><div class="tt"><span data-ko>KIST 선임연구원</span><span data-en>Senior Research Scientist, KIST</span><span data-cn>KIST高级研究员</span></div></div>
-    <div class="ti fu"><div class="ty">2008–2013</div><div class="tt"><span data-ko>MIT 화학공학과 Ph.D.</span><span data-en>Ph.D. in Chemical Engineering, MIT</span><span data-cn>MIT化学工程博士</span></div><div class="td">Advisor: Prof. T. Alan Hatton · Minor: Materials Science & Engineering</div></div>
-    <div class="ti fu"><div class="ty">2004–2008</div><div class="tt"><span data-ko>KIST 연구원</span><span data-en>Research Scientist, KIST</span><span data-cn>KIST研究员</span></div></div>
-    <div class="ti fu"><div class="ty">1998–2004</div><div class="tt"><span data-ko>서울대학교 화학생물공학부 학사 (Magna Cum Laude) · 석사</span><span data-en>B.S. (Magna Cum Laude) & M.S. — Chemical Engineering, SNU</span><span data-cn>首尔大学化学生物工学学士（优等）· 硕士</span></div><div class="td"><span data-ko>부전공: 물리학</span><span data-en>Minor: Physics</span><span data-cn>辅修：物理学</span></div></div>
+    <div class="ti fu"><div class="ty">2025–present</div><div class="tt"><span data-ko>성균관대학교 공과대학 부학장</span><span data-en>Associate Dean, School of Engineering, SKKU</span></div></div>
+    <div class="ti fu"><div class="ty">2024–present</div><div class="tt"><span data-ko>성균관대학교 부교수</span><span data-en>Associate Professor, SKKU</span></div><div class="td"><span data-ko>화학공학부, 반도체융합공학과, 미래에너지공학과, SIEST, 양자정보공학과</span><span data-en>School of ChemE, Semiconductor Conv. Eng., Future Energy Eng., SIEST, Quantum Info. Eng.</span></div></div>
+    <div class="ti fu"><div class="ty">2023</div><div class="tt"><span data-ko>과학기술정보통신부 장관 표창</span><span data-en>Commendation, Minister of Science and ICT (MSIT)</span></div></div>
+    <div class="ti fu"><div class="ty">2021–2024</div><div class="tt"><span data-ko>성균관대학교 조교수</span><span data-en>Assistant Professor, SKKU</span></div></div>
+    <div class="ti fu"><div class="ty">2019–2021</div><div class="tt"><span data-ko>한국과학기술연구원(KIST) 책임연구원</span><span data-en>Principal Research Scientist, KIST</span></div><div class="td"><span data-ko>나노포토닉스연구센터 / UST 부교수 겸직</span><span data-en>Center for Nanophotonics / UST Assoc. Prof.</span></div></div>
+    <div class="ti fu"><div class="ty">2019</div><div class="tt"><span data-ko>KIST 젊은 연구자 (Young Fellow) 선정</span><span data-en>Selected as KIST Young Fellow</span></div></div>
+    <div class="ti fu"><div class="ty">2014–2019</div><div class="tt"><span data-ko>KIST 선임연구원</span><span data-en>Senior Research Scientist, KIST</span></div></div>
+    <div class="ti fu"><div class="ty">2008–2013</div><div class="tt"><span data-ko>MIT 화학공학과 Ph.D.</span><span data-en>Ph.D. in Chemical Engineering, MIT</span></div><div class="td">Advisor: Prof. T. Alan Hatton · Minor: Materials Science & Engineering</div></div>
+    <div class="ti fu"><div class="ty">2004–2008</div><div class="tt"><span data-ko>KIST 연구원</span><span data-en>Research Scientist, KIST</span></div></div>
+    <div class="ti fu"><div class="ty">1998–2004</div><div class="tt"><span data-ko>서울대학교 화학생물공학부 학사 (Magna Cum Laude) · 석사</span><span data-en>B.S. (Magna Cum Laude) & M.S. — Chemical Engineering, SNU</span></div><div class="td"><span data-ko>부전공: 물리학</span><span data-en>Minor: Physics</span></div></div>
   </div>
 </div>
 </section>
@@ -877,30 +875,30 @@ footer a:hover{color:var(--acc)}
 <!-- ==================== CONTACT ==================== -->
 <section id="contact">
 <div class="si">
-  <div class="sl fu"><span data-ko>연락처</span><span data-en>Contact</span><span data-cn>联系方式</span></div>
-  <h2 class="st fu"><span data-ko>연락 및 외부 링크</span><span data-en>Contact & Links</span><span data-cn>联系方式与外部链接</span></h2>
+  <div class="sl fu"><span data-ko>연락처</span><span data-en>Contact</span></div>
+  <h2 class="st fu"><span data-ko>연락 및 외부 링크</span><span data-en>Contact & Links</span></h2>
   <div class="ctg fu" style="margin-top:2rem">
     <div>
       <div class="cti"><div class="ct-icon">✉️</div><div><div class="lb">Email</div><div class="vl"><a href="mailto:sjkwon@skku.edu">sjkwon@skku.edu</a></div></div></div>
-      <div class="cti"><div class="ct-icon">📍</div><div><div class="lb">Office</div><div class="vl"><span data-ko>경기도 수원시 장안구 서부로 2066 성균관대학교 자연과학캠퍼스 제2공학관 25303B</span><span data-en>Rm. 25303B, 2066 Seobu-Ro, Jangan-Gu, Suwon 16417, South Korea</span><span data-cn>韩国京畿道水原市长安区西部路2066 成均馆大学自然科学校区第二工学馆25303B</span></div></div></div>
+      <div class="cti"><div class="ct-icon">📍</div><div><div class="lb">Office</div><div class="vl"><span data-ko>경기도 수원시 장안구 서부로 2066 성균관대학교 자연과학캠퍼스 제2공학관 25303B</span><span data-en>Rm. 25303B, 2066 Seobu-Ro, Jangan-Gu, Suwon 16417, South Korea</span></div></div></div>
       <div class="cti"><div class="ct-icon">📞</div><div><div class="lb">Phone</div><div class="vl">+82-31-290-7281 (Office)</div></div></div>
       <div class="cti"><div class="ct-icon">🔬</div><div><div class="lb">Lab</div><div class="vl">Smart Process & Materials Design Lab (SPMDL)</div></div></div>
     </div>
     <div>
-      <h3 style="font-size:.95rem;font-weight:600;margin-bottom:1.25rem"><span data-ko>외부 링크</span><span data-en>External Links</span><span data-cn>外部链接</span></h3>
+      <h3 style="font-size:.95rem;font-weight:600;margin-bottom:1.25rem"><span data-ko>외부 링크</span><span data-en>External Links</span></h3>
       <div class="ct-links">
         <a class="ct-link" href="https://scholar.google.com/citations?user=WkNo59sAAAAJ&hl=en" target="_blank">📊 Google Scholar</a>
         <a class="ct-link" href="https://sites.google.com/view/spmdl/home" target="_blank">🔬 SPMDL Lab</a>
         <a class="ct-link" href="https://www.rand.org/pubs/research_reports/RRA2969-1.html" target="_blank">RAND Report</a>
         <a class="ct-link" href="https://www.globalasia.org/v17no4/focus/opportunities-await-if-china-is-shut-out-of-semiconductor-innovation_seok-joon-kwon" target="_blank">🌏 Global Asia</a>
         <a class="ct-link" href="https://www.youtube.com/@UCQxFBTiTvWBROdy5RQmSJ3Q" target="_blank">YouTube</a>
-        <a class="ct-link" href="http://www.firenzedt.com/news/articleView.html?idxno=26439" target="_blank"><span data-ko>피렌체의 식탁</span><span data-en>Firenze Table</span><span data-cn>佛罗伦萨餐桌</span></a>
-        <a class="ct-link" href="https://store.kyobobook.co.kr/person/detail/1116109901" target="_blank">📚 <span data-ko>교보문고 저자</span><span data-en>Kyobo Author</span><span data-cn>教保文库作者</span></a>
+        <a class="ct-link" href="http://www.firenzedt.com/news/articleView.html?idxno=26439" target="_blank"><span data-ko>피렌체의 식탁</span><span data-en>Firenze Table</span></a>
+        <a class="ct-link" href="https://store.kyobobook.co.kr/person/detail/1116109901" target="_blank">📚 <span data-ko>교보문고 저자</span><span data-en>Kyobo Author</span></a>
       </div>
       <p style="margin-top:1.5rem;font-size:.82rem;color:var(--txt2);line-height:1.7">
         <span data-ko>전략 컨설팅, 강연, 미디어 출연 문의는 이메일로 연락 부탁드립니다.</span>
         <span data-en>For inquiries on consulting, lectures, or media, please contact via email.</span>
-        <span data-cn>如需战略咨询、演讲或媒体相关事宜，请通过邮件联系。</span>
+        
       </p>
     </div>
   </div>
@@ -909,7 +907,7 @@ footer a:hover{color:var(--acc)}
 
 <footer>
   <div class="fw">S. Joon <span>Kwon</span></div>
-  <p>© 2026 Seokjoon Kwon (S. Joon Kwon), Ph.D. · 권석준 · 权锡俊</p>
+  <p>© 2026 Seokjoon Kwon (S. Joon Kwon), Ph.D. · 권석준 · 權錫俊</p>
   <p style="margin-top:.5rem"><a href="mailto:sjkwon@skku.edu">sjkwon@skku.edu</a> · Sungkyunkwan University</p>
 </footer>
 
@@ -929,10 +927,11 @@ function setLang(lang) {
 (function() {
   var saved = null;
   try { saved = localStorage.getItem('siteLang'); } catch (e) {}
+  if (saved === 'cn') saved = 'en';
   var lang = saved;
   if (!lang) {
     var nav = (navigator.language || '').toLowerCase();
-    lang = nav.indexOf('en') === 0 ? 'en' : nav.indexOf('zh') === 0 ? 'cn' : 'ko';
+    lang = nav.indexOf('ko') === 0 ? 'ko' : 'en';
   }
   if (lang !== 'ko') {
     document.body.className = lang;
