@@ -23,20 +23,28 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 /* === VARIABLES === */
 :root {
-  --bg: #faf9f6; --bg-dark: #0c0f14; --bg-card: #fff; --bg-card-dark: #1a1f2e;
-  --txt: #1a1a2e; --txt2: #4a4a6a; --txt-l: #e8e6e1; --txt-m: #8a8aa0;
-  --acc: #b8860b; --acc-l: #d4a843; --bdr: #e5e3de; --bdr-d: #2a2f3e;
-  --sh-s: 0 1px 3px rgba(0,0,0,.06); --sh-m: 0 4px 16px rgba(0,0,0,.08); --sh-l: 0 12px 40px rgba(0,0,0,.12);
-  --r: 6px; --rl: 12px; --max: 1200px; --nav: 64px;
-  --fd: 'Cormorant Garamond','Noto Serif KR','Noto Serif SC',serif;
-  --fb: 'DM Sans','Noto Sans KR','Noto Sans SC',sans-serif;
-  --fk: 'Noto Serif KR',serif; --fkb: 'Noto Sans KR',sans-serif;
+  --bg: #FAF8F4; --bg-dark: #16294A; --bg-card: #fff; --bg-card-dark: #1D355C;
+  --txt: #1C2433; --txt2: #46536B; --txt-l: #EDEAE2; --txt-m: #838CA0;
+  --navy: #244271; --acc: #D9A441; --acc-l: #E2B65F; --acc-t: #A67A28;
+  --bdr: #E7E2D8; --bdr-d: #30507F;
+  --sh-s: 0 1px 3px rgba(22,41,74,.07); --sh-m: 0 6px 20px rgba(22,41,74,.1); --sh-l: 0 16px 48px rgba(22,41,74,.16);
+  --r: 6px; --rl: 10px; --max: 1200px; --nav: 64px;
+  --fd: 'Source Serif 4','Noto Serif KR','Noto Serif SC',serif;
+  --fb: 'Inter','Pretendard Variable',Pretendard,'Noto Sans KR','Noto Sans SC',sans-serif;
+  --fk: 'Noto Serif KR',serif; --fkb: 'Pretendard Variable','Noto Sans KR',sans-serif;
   --fc: 'Noto Serif SC',serif; --fcb: 'Noto Sans SC',sans-serif;
   --fm: 'JetBrains Mono',monospace;
+}
+::selection{background:var(--navy);color:#fff}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .fu{opacity:1;transform:none}
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;font-size:16px}
@@ -57,30 +65,31 @@ body.cn{font-family:'Noto Sans SC','DM Sans',sans-serif}
 body.cn .section-title,body.cn .hero-name-kr{font-family:var(--fc)}
 
 /* === NAV === */
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(1.5rem,4vw,3rem);background:rgba(250,249,246,.92);backdrop-filter:blur(20px) saturate(1.8);border-bottom:1px solid var(--bdr);transition:all .3s cubic-bezier(0.4,0,0.2,1)}
-nav.scrolled{box-shadow:var(--sh-s);background:rgba(250,249,246,.95)}
-.nav-logo{font-family:var(--fd);font-size:1.15rem;font-weight:700;color:var(--txt);text-decoration:none;letter-spacing:-.02em;transition:color .2s}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(1.5rem,4vw,3rem);background:rgba(250,248,244,.9);backdrop-filter:blur(20px) saturate(1.8);border-bottom:1px solid var(--bdr);transition:all .3s cubic-bezier(0.4,0,0.2,1)}
+nav::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--navy) 0%,var(--navy) 55%,var(--acc) 100%)}
+nav.scrolled{box-shadow:var(--sh-s);background:rgba(250,248,244,.96)}
+.nav-logo{font-family:var(--fd);font-size:1.18rem;font-weight:700;color:var(--navy);text-decoration:none;letter-spacing:-.02em;transition:color .2s}
 .nav-logo:hover{color:var(--acc)}
-.nav-logo span{color:var(--acc)}
+.nav-logo span{color:var(--acc-t)}
 .nav-links{display:flex;gap:.25rem;align-items:center}
 .nav-links a{font-size:.82rem;font-weight:500;color:var(--txt2);text-decoration:none;padding:.4rem .75rem;border-radius:var(--r);transition:all .2s cubic-bezier(0.4,0,0.2,1)}
-.nav-links a:hover{color:var(--txt);background:rgba(184,134,11,.08);transform:translateY(-1px)}
+.nav-links a:hover{color:var(--txt);background:rgba(217,164,65,.08);transform:translateY(-1px)}
 .lang-group{display:flex;gap:2px;margin-left:.75rem}
 .lang-btn{font-size:.7rem;font-weight:700;letter-spacing:.06em;padding:.3rem .6rem;border:1.5px solid var(--bdr);border-radius:0;background:none;cursor:pointer;color:var(--txt2);transition:all .2s cubic-bezier(0.4,0,0.2,1)}
 .lang-btn:first-child{border-radius:100px 0 0 100px}
 .lang-btn:last-child{border-radius:0 100px 100px 0}
-.lang-btn.active{background:var(--txt);color:var(--bg);border-color:var(--txt);transform:translateY(-1px)}
+.lang-btn.active{background:var(--navy);color:#fff;border-color:var(--navy);transform:translateY(-1px)}
 .nav-mob{display:none;background:none;border:none;cursor:pointer;padding:.5rem}
 .nav-mob svg{width:22px;height:22px;stroke:var(--txt);transition:stroke .2s}
 
 /* === HERO === */
 .hero{min-height:100vh;display:flex;align-items:center;padding:calc(var(--nav) + 3rem) clamp(1.5rem,4vw,3rem) 4rem;position:relative}
-.hero::after{content:'';position:absolute;top:0;right:0;width:45%;height:100%;background:linear-gradient(135deg,transparent 40%,rgba(184,134,11,.04) 100%);pointer-events:none}
-.hero-inner{max-width:var(--max);margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.hero::after{content:'';position:absolute;top:0;right:0;width:52%;height:100%;background:radial-gradient(ellipse at 85% 20%,rgba(36,66,113,.06),transparent 60%),linear-gradient(135deg,transparent 45%,rgba(217,164,65,.05) 100%);pointer-events:none}
+.hero-inner{max-width:var(--max);margin:0 auto;width:100%;display:grid;grid-template-columns:1.08fr .92fr;gap:4.5rem;align-items:center;position:relative;z-index:1}
 .hero-text{max-width:560px}
-.hero-label{font-family:var(--fm);font-size:.7rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--acc);margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem}
+.hero-label{font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--acc-t);margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem}
 .hero-label::before{content:'';width:32px;height:1.5px;background:var(--acc)}
-.hero-name{font-family:var(--fd);font-size:clamp(2.6rem,5vw,3.8rem);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:var(--txt);margin-bottom:.25rem}
+.hero-name{font-family:var(--fd);font-size:clamp(2.6rem,5vw,3.9rem);font-weight:700;line-height:1.08;letter-spacing:-.012em;color:var(--navy);margin-bottom:.25rem}
 .hero-name-sub{font-family:var(--fm);font-size:.85rem;color:var(--txt-m);margin-bottom:.4rem;letter-spacing:.02em}
 .hero-name-kr{font-family:var(--fk);font-size:clamp(1.3rem,2.5vw,1.7rem);font-weight:600;color:var(--txt2);margin-bottom:1.5rem;letter-spacing:.05em}
 .hero-title{font-size:1.02rem;color:var(--txt2);line-height:1.8;margin-bottom:2rem}
@@ -90,12 +99,31 @@ nav.scrolled{box-shadow:var(--sh-s);background:rgba(250,249,246,.95)}
 .role-chip:hover{border-color:var(--acc);color:var(--acc);transform:translateY(-1px)}
 .role-chip.ac{background:var(--acc);color:#fff;border-color:var(--acc)}
 .hero-stats{display:flex;gap:2.5rem;padding-top:2rem;border-top:1px solid var(--bdr)}
-.hero-stat-num{font-family:var(--fd);font-size:2rem;font-weight:700;color:var(--txt);line-height:1}
+.hero-cta{display:flex;gap:.8rem;margin-bottom:2.5rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-size:.88rem;font-weight:600;text-decoration:none;padding:.75rem 1.5rem;border-radius:var(--r);transition:all .22s cubic-bezier(0.4,0,0.2,1);letter-spacing:.01em}
+.btn-primary{background:var(--navy);color:#fff;border:1.5px solid var(--navy)}
+.btn-primary:hover{background:#1B3359;transform:translateY(-2px);box-shadow:0 8px 20px rgba(36,66,113,.25)}
+.btn-ghost{background:transparent;color:var(--navy);border:1.5px solid rgba(36,66,113,.35)}
+.btn-ghost:hover{border-color:var(--navy);background:rgba(36,66,113,.05);transform:translateY(-2px)}
+.hero-stat-num{font-family:var(--fd);font-size:2.1rem;font-weight:700;color:var(--navy);line-height:1}
 .hero-stat-label{font-size:.72rem;color:var(--txt-m);margin-top:.3rem;font-weight:500}
 
-/* Hero card */
+/* Hero visual: portrait + offset frame + credential card */
+.hero-visual{position:relative;max-width:430px;width:100%;justify-self:end;margin-right:.75rem}
+.hero-visual::before{content:'';position:absolute;top:22px;left:-22px;right:22px;bottom:-22px;border:1.5px solid var(--acc);border-radius:14px;z-index:0}
+.hero-portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 24%;border-radius:14px;position:relative;z-index:1;box-shadow:0 24px 60px rgba(22,41,74,.28)}
 .hero-card{background:var(--bg-dark);color:var(--txt-l);border-radius:var(--rl);padding:2.5rem;position:relative;overflow:hidden;box-shadow:var(--sh-m)}
-.hero-card::before{content:'';position:absolute;top:-60px;right:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(184,134,11,.15),transparent 70%)}
+.cred-band{background:var(--bg-dark);color:var(--txt-l);padding:1.6rem clamp(1.5rem,4vw,3rem);position:relative}
+.cred-band::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--acc),transparent 70%)}
+.cb-in{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:2rem;align-items:center}
+.cb-l{font-size:.64rem;color:rgba(255,255,255,.42);letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:.35rem}
+.cb-v{font-size:.84rem;font-weight:500;line-height:1.5}
+.cb-cite{color:var(--acc-l);text-decoration:none}
+.cb-cite:hover{color:#fff}
+.cb-links{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:flex-end}
+.cb-links a{font-size:.72rem;font-weight:600;color:var(--acc-l);text-decoration:none;padding:.32rem .75rem;border:1px solid rgba(217,164,65,.35);border-radius:100px;transition:all .2s}
+.cb-links a:hover{background:rgba(217,164,65,.15);border-color:var(--acc-l)}
+.hero-card::before{content:'';position:absolute;top:-60px;right:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(217,164,65,.15),transparent 70%)}
 .hc-label{font-family:var(--fm);font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--acc-l);margin-bottom:1.5rem}
 .hero-card h3{font-family:var(--fd);font-size:1.45rem;font-weight:600;margin-bottom:1.5rem;line-height:1.3}
 .hc-list{list-style:none}
@@ -104,8 +132,8 @@ nav.scrolled{box-shadow:var(--sh-s);background:rgba(250,249,246,.95)}
 .hc-list .lb{color:rgba(255,255,255,.5);font-size:.78rem;flex-shrink:0}
 .hc-list .vl{color:var(--txt-l);font-weight:500;text-align:right}
 .hc-links{display:flex;gap:.5rem;margin-top:1.5rem;flex-wrap:wrap}
-.hc-links a{font-size:.72rem;font-weight:600;color:var(--acc-l);text-decoration:none;padding:.3rem .7rem;border:1px solid rgba(184,134,11,.3);border-radius:100px;transition:all .2s cubic-bezier(0.4,0,0.2,1)}
-.hc-links a:hover{background:rgba(184,134,11,.15);border-color:var(--acc-l);transform:translateY(-1px)}
+.hc-links a{font-size:.72rem;font-weight:600;color:var(--acc-l);text-decoration:none;padding:.3rem .7rem;border:1px solid rgba(217,164,65,.3);border-radius:100px;transition:all .2s cubic-bezier(0.4,0,0.2,1)}
+.hc-links a:hover{background:rgba(217,164,65,.15);border-color:var(--acc-l);transform:translateY(-1px)}
 
 /* Google Scholar live badge */
 .gs-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(66,133,244,.1);border:1px solid rgba(66,133,244,.2);border-radius:100px;padding:.25rem .7rem;font-size:.7rem;font-weight:600;color:#4285f4;margin-top:.75rem;text-decoration:none;transition:all .2s cubic-bezier(0.4,0,0.2,1)}
@@ -115,20 +143,21 @@ nav.scrolled{box-shadow:var(--sh-s);background:rgba(250,249,246,.95)}
 /* === SECTIONS === */
 section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 .si{max-width:var(--max);margin:0 auto}
-.sl{font-family:var(--fm);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);margin-bottom:.75rem;display:flex;align-items:center;gap:.75rem}
-.sl::before{content:'';width:24px;height:1.5px;background:var(--acc)}
-.st{font-family:var(--fd);font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:700;line-height:1.2;letter-spacing:-.02em;color:var(--txt);margin-bottom:1rem}
+.sl{font-size:.74rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--acc-t);margin-bottom:.8rem;display:flex;align-items:center;gap:.75rem}
+.sl::before{content:'';width:28px;height:2px;background:var(--acc)}
+.st{font-family:var(--fd);font-size:clamp(1.8rem,3.5vw,2.55rem);font-weight:700;line-height:1.18;letter-spacing:-.01em;color:var(--navy);margin-bottom:1rem}
 .ss{font-size:1rem;color:var(--txt2);max-width:640px;line-height:1.7;margin-bottom:3rem}
 .dark{background:var(--bg-dark);color:var(--txt-l)}
-.dark .st{color:var(--txt-l)}
+.dark .st{color:#F3EFE5}
+.dark .sl{color:var(--acc-l)}
 .dark .ss{color:rgba(255,255,255,.6)}
-.alt-bg{background:#f5f3ee}
+.alt-bg{background:#F3EFE7}
 
 /* === CONSULTING GRID === */
 .cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.5rem}
 .cc{background:var(--bg-card);border:1px solid var(--bdr);border-radius:var(--rl);padding:2rem;transition:all .3s cubic-bezier(0.4,0,0.2,1);position:relative;box-shadow:var(--sh-s)}
-.cc:hover{box-shadow:var(--sh-m);transform:translateY(-4px)}
-.cc-org{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:.75rem}
+.cc:hover{box-shadow:var(--sh-m);border-color:rgba(217,164,65,.55);transform:translateY(-4px)}
+.cc-org{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc-t);margin-bottom:.75rem}
 .cc h3{font-size:.95rem;font-weight:600;margin-bottom:.5rem;line-height:1.5}
 .cc p{font-size:.82rem;color:var(--txt2);line-height:1.6}
 .cc-meta{font-size:.72rem;color:var(--txt-m);margin-top:.75rem}
@@ -138,7 +167,7 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 .gg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
 .gc{background:var(--bg-card-dark);border:1px solid var(--bdr-d);border-radius:var(--rl);padding:2rem;transition:all .3s cubic-bezier(0.4,0,0.2,1)}
 .gc:hover{border-color:var(--acc);transform:translateY(-2px)}
-.gc-icon{width:40px;height:40px;border-radius:50%;background:rgba(184,134,11,.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:1rem}
+.gc-icon{width:40px;height:40px;border-radius:50%;background:rgba(217,164,65,.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:1rem}
 .gc h3{font-size:.9rem;font-weight:600;margin-bottom:.5rem;color:var(--txt-l)}
 .gc p{font-size:.78rem;color:rgba(255,255,255,.5);line-height:1.6}
 .gc .yr{font-family:var(--fm);font-size:.7rem;color:var(--acc-l);margin-top:.5rem}
@@ -146,14 +175,14 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 /* === MEDIA GRID === */
 .mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.25rem}
 .mc{background:var(--bg-card);border:1px solid var(--bdr);border-radius:var(--rl);padding:1.75rem;transition:all .3s cubic-bezier(0.4,0,0.2,1);text-decoration:none;color:inherit;display:block;box-shadow:var(--sh-s)}
-.mc:hover{box-shadow:var(--sh-m);transform:translateY(-3px)}
+.mc:hover{box-shadow:var(--sh-m);border-color:rgba(217,164,65,.5);transform:translateY(-3px)}
 .badge{display:inline-block;font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .6rem;border-radius:100px;margin-bottom:.75rem}
-.b-tv{background:#dbeafe;color:#1e40af}.b-youtube{background:#fef3c7;color:#92400e}.b-column{background:#ede9fe;color:#6d28d9}.b-interview{background:#d1fae5;color:#065f46}.b-policy{background:#fce7f3;color:#9d174d}
+.b-tv{background:#DFE8F5;color:#244271}.b-youtube{background:#F6ECD4;color:#8A6420}.b-column{background:#E9E4F4;color:#4C3E8F}.b-interview{background:#DDEDE3;color:#1F6B4A}.b-policy{background:#F6E0E6;color:#9C3353}
 .mc h3{font-size:.9rem;font-weight:600;margin-bottom:.4rem;line-height:1.5}
 .mc .src{font-size:.75rem;color:var(--txt-m);font-weight:500}
 .mc .dt{font-size:.72rem;color:var(--txt-m)}
 .vc{background:var(--bg-card);border:1px solid var(--bdr);border-radius:var(--rl);overflow:hidden;transition:all .3s cubic-bezier(0.4,0,0.2,1);text-decoration:none;color:inherit;display:flex;flex-direction:column;box-shadow:var(--sh-s)}
-.vc:hover{box-shadow:var(--sh-m);transform:translateY(-3px)}
+.vc:hover{box-shadow:var(--sh-m);border-color:rgba(217,164,65,.5);transform:translateY(-3px)}
 .vc .th{position:relative;aspect-ratio:16/9;background:#0f172a;overflow:hidden;flex-shrink:0}
 .vc .th img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
 .vc:hover .th img{transform:scale(1.045)}
@@ -169,7 +198,7 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 /* === BOOKS GRID === */
 .bg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
 .bc{background:var(--bg-card);border:1px solid var(--bdr);border-radius:var(--rl);padding:2rem;text-align:center;transition:all .3s cubic-bezier(0.4,0,0.2,1);box-shadow:var(--sh-s)}
-.bc:hover{box-shadow:var(--sh-m);transform:translateY(-3px)}
+.bc:hover{box-shadow:var(--sh-m);border-color:rgba(217,164,65,.5);transform:translateY(-3px)}
 .bc-em{font-size:3rem;margin-bottom:1rem}
 .bc h3{font-size:1rem;font-weight:700;margin-bottom:.3rem}
 .bc .bsub{font-size:.78rem;color:var(--txt-m);margin-bottom:.75rem}
@@ -180,7 +209,7 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 /* === RESEARCH GRID === */
 .rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.25rem}
 .rc{background:var(--bg-card-dark);border:1px solid var(--bdr-d);border-radius:var(--rl);padding:1.75rem;transition:all .3s cubic-bezier(0.4,0,0.2,1)}
-.rc:hover{border-color:rgba(184,134,11,.4);transform:translateY(-2px)}
+.rc:hover{border-color:rgba(226,182,95,.55);transform:translateY(-2px)}
 .rc-n{font-family:var(--fm);font-size:.65rem;color:var(--acc-l);margin-bottom:.75rem}
 .rc h3{font-size:.95rem;font-weight:600;color:var(--txt-l);margin-bottom:.5rem;line-height:1.4}
 .rc p{font-size:.8rem;color:rgba(255,255,255,.5);line-height:1.6}
@@ -189,7 +218,7 @@ a.rc{color:inherit}a.rc:hover{color:inherit}
 /* === PUBLICATIONS === */
 .pl{display:flex;flex-direction:column;gap:1rem}
 .pi{display:grid;grid-template-columns:120px 1fr auto;gap:1.25rem;align-items:start;padding:1.25rem 0;border-bottom:1px solid var(--bdr)}
-.pj{font-family:var(--fm);font-size:.62rem;font-weight:600;color:var(--acc);letter-spacing:.02em;padding-top:.25rem;line-height:1.4}
+.pj{font-family:var(--fm);font-size:.62rem;font-weight:600;color:var(--acc-t);letter-spacing:.02em;padding-top:.25rem;line-height:1.4}
 .pt{font-size:.86rem;font-weight:500;line-height:1.5}
 .pt em{font-style:italic;color:var(--txt2);font-weight:400;font-size:.8rem}
 .py{font-family:var(--fm);font-size:.75rem;color:var(--txt-m);white-space:nowrap}
@@ -200,25 +229,27 @@ a.rc{color:inherit}a.rc:hover{color:inherit}
 .tl::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--bdr)}
 .ti{position:relative;padding-bottom:2rem}
 .ti::before{content:'';position:absolute;left:-2.5rem;top:.5rem;width:10px;height:10px;border-radius:50%;background:var(--acc);border:2px solid var(--bg)}
-.alt-bg .ti::before{border-color:#f5f3ee}
-.ty{font-family:var(--fm);font-size:.7rem;color:var(--acc);margin-bottom:.25rem}
+.alt-bg .ti::before{border-color:#F3EFE7}
+.ty{font-family:var(--fm);font-size:.7rem;color:var(--acc-t);margin-bottom:.25rem}
 .tt{font-size:.95rem;font-weight:600;margin-bottom:.2rem}
 .td{font-size:.82rem;color:var(--txt2)}
 
 /* === CONTACT === */
 .ctg{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
 .cti{display:flex;gap:1rem;align-items:start;margin-bottom:1.5rem}
-.ct-icon{width:36px;height:36px;border-radius:50%;background:rgba(184,134,11,.1);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0}
+.ct-icon{width:36px;height:36px;border-radius:50%;background:rgba(217,164,65,.1);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0}
 .cti .lb{font-size:.72rem;color:var(--txt-m);font-weight:500}
 .cti .vl{font-size:.9rem;font-weight:500}
 .cti a{color:var(--txt);text-decoration:none;transition:color .2s}
 .cti a:hover{color:var(--acc)}
 .ct-links{display:flex;flex-wrap:wrap;gap:.75rem}
 .ct-link{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:500;color:var(--txt);text-decoration:none;padding:.6rem 1.2rem;border:1px solid var(--bdr);border-radius:var(--r);transition:all .2s cubic-bezier(0.4,0,0.2,1)}
-.ct-link:hover{border-color:var(--acc);color:var(--acc);background:rgba(184,134,11,.04);transform:translateY(-1px)}
+.ct-link:hover{border-color:var(--navy);color:var(--navy);background:rgba(36,66,113,.05);transform:translateY(-1px)}
 
 /* === FOOTER === */
-footer{background:var(--bg-dark);color:rgba(255,255,255,.4);padding:3rem clamp(1.5rem,4vw,3rem);text-align:center;font-size:.78rem}
+footer{background:#101F38;color:rgba(255,255,255,.45);padding:3.5rem clamp(1.5rem,4vw,3rem) 3rem;text-align:center;font-size:.78rem}
+footer .fw{font-family:var(--fd);font-size:1.15rem;font-weight:700;color:#EDEAE2;margin-bottom:.75rem}
+footer .fw span{color:var(--acc-l)}
 footer a{color:var(--acc-l);text-decoration:none;transition:color .2s}
 footer a:hover{color:var(--acc)}
 
@@ -229,6 +260,9 @@ footer a:hover{color:var(--acc)}
 /* === RESPONSIVE === */
 @media(max-width:900px){
   .hero-inner{grid-template-columns:1fr;gap:2.5rem}
+  .hero-visual{justify-self:start;max-width:400px;margin:0 0 0 .75rem}
+  .cb-in{grid-template-columns:1fr 1fr}
+  .cb-links{justify-content:flex-start}
   .hero-card{max-width:480px}
   .gg{grid-template-columns:1fr}
   .ctg{grid-template-columns:1fr}
@@ -299,6 +333,10 @@ footer a:hover{color:var(--acc)}
       <span class="role-chip"><span data-ko>과학 커뮤니케이터</span><span data-en>Science Communicator</span><span data-cn>科学传播者</span></span>
       <span class="role-chip"><span data-ko>기술 컨설턴트</span><span data-en>Tech Consultant</span><span data-cn>技术顾问</span></span>
     </div>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary"><span data-ko>협업·자문 문의</span><span data-en>Professional Inquiries</span><span data-cn>合作·咨询</span></a>
+      <a href="#strategy" class="btn btn-ghost"><span data-ko>주요 활동 보기</span><span data-en>Explore My Work</span><span data-cn>查看主要工作</span></a>
+    </div>
     <div class="hero-stats">
       <div>
         <div class="hero-stat-num">6</div>
@@ -319,32 +357,37 @@ footer a:hover{color:var(--acc)}
     </div>
   </div>
 
-  <div class="hero-card fu" style="transition-delay:.15s">
-    <div class="hc-label">Profile</div>
-    <h3>
-      <span data-ko>학계·산업·정부를 잇는<br>반도체 전략의 허브</span>
-      <span data-en>Where Semiconductor R&D<br>Meets Global Strategy</span>
-      <span data-cn>连接学术·产业·政府的<br>半导体战略枢纽</span>
-    </h3>
-    <ul class="hc-list">
-      <li><span class="lb">Position</span><span class="vl"><span data-ko>부교수 / 공과대학 부학장</span><span data-en>Assoc. Prof. / Assoc. Dean</span><span data-cn>副教授 / 工学院副院长</span></span></li>
-      <li><span class="lb">Affiliation</span><span class="vl">SKKU (Sungkyunkwan Univ.)</span></li>
-      <li><span class="lb">Education</span><span class="vl">MIT Ph.D. · SNU B.S./M.S.</span></li>
-      <li><span class="lb">Departments</span><span class="vl"><span data-ko>화학공학 · 반도체융합 · 미래에너지 · 양자정보</span><span data-en>ChemE · Semiconductor · Energy · Quantum</span><span data-cn>化工 · 半导体融合 · 未来能源 · 量子信息</span></span></li>
-      <li><span class="lb">Lab</span><span class="vl">SPMDL</span></li>
-    </ul>
-    <a href="https://scholar.google.com/citations?user=WkNo59sAAAAJ&hl=en" target="_blank" class="gs-badge" title="Google Scholar Profile">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>
-      Google Scholar — <span data-ko>피인용</span><span data-en>Cited by</span><span data-cn>被引</span> <strong>3,641</strong>
-    </a>
-    <div class="hc-links" style="margin-top:1rem">
-      <a href="https://scholar.google.com/citations?user=WkNo59sAAAAJ&hl=en" target="_blank">Google Scholar ↗</a>
+  <div class="hero-visual fu" style="transition-delay:.15s">
+    <img class="hero-portrait" src="assets/portrait_sjk_2026.jpg" alt="Seokjoon Kwon portrait">
+    </div>
+</div>
+</section>
+
+<!-- ==================== CREDENTIAL BAND ==================== -->
+<div class="cred-band">
+  <div class="cb-in">
+    <div class="cb-item">
+      <div class="cb-l">Position</div>
+      <div class="cb-v"><span data-ko>부교수 · 공과대학 부학장, 성균관대</span><span data-en>Assoc. Professor &amp; Assoc. Dean, SKKU</span><span data-cn>副教授 · 工学院副院长, 成均馆大学</span></div>
+    </div>
+    <div class="cb-item">
+      <div class="cb-l">Education</div>
+      <div class="cb-v">MIT Ph.D. · SNU B.S./M.S.</div>
+    </div>
+    <div class="cb-item">
+      <div class="cb-l">Departments</div>
+      <div class="cb-v"><span data-ko>화학공학 · 반도체융합 · 미래에너지 · 양자정보</span><span data-en>ChemE · Semiconductor · Energy · Quantum</span><span data-cn>化工 · 半导体融合 · 未来能源 · 量子信息</span></div>
+    </div>
+    <div class="cb-item">
+      <div class="cb-l">Citations</div>
+      <div class="cb-v"><a href="https://scholar.google.com/citations?user=WkNo59sAAAAJ&amp;hl=en" target="_blank" class="cb-cite">Google Scholar · <strong>3,641</strong> ↗</a></div>
+    </div>
+    <div class="cb-links">
       <a href="https://sites.google.com/view/spmdl/home" target="_blank">SPMDL Lab ↗</a>
-      <a href="https://www.rand.org/pubs/research_reports/RRA2969-1.html" target="_blank">RAND Report ↗</a>
+      <a href="https://www.rand.org/pubs/research_reports/RRA2969-1.html" target="_blank">RAND ↗</a>
     </div>
   </div>
 </div>
-</section>
 
 <!-- ==================== STRATEGY & CONSULTING ==================== -->
 <section id="strategy">
@@ -401,7 +444,7 @@ footer a:hover{color:var(--acc)}
 
   <h3 style="font-family:var(--fd);font-size:1.4rem;font-weight:600;margin:3rem 0 1.5rem;color:var(--txt);">🎬 <span data-ko>유튜브</span><span data-en>YouTube</span><span data-cn>YouTube</span></h3>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc);margin:1.5rem 0 1rem;"><span data-ko>삼프로TV 압권 — 반도체 삼국지 시리즈</span><span data-en>3PRO TV — Semiconductor Trilogy Series</span><span data-cn>3PRO TV — 半导体三国志系列</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:1.5rem 0 1rem;"><span data-ko>삼프로TV 압권 — 반도체 삼국지 시리즈</span><span data-en>3PRO TV — Semiconductor Trilogy Series</span><span data-cn>3PRO TV — 半导体三国志系列</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=QEeoHddvE6Q" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/QEeoHddvE6Q/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">압권</span><h3>"일본, 기술력의 함정에 빠지다"</h3><p class="src">3PRO TV · 반도체 삼국지 시리즈</p></div></a>
     <a href="https://www.youtube.com/watch?v=ehpPfpj9Fi4" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ehpPfpj9Fi4/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">압권</span><h3>"가진 건 기술뿐인 한국, 반도체 신화는 이어질까?" (3부 1화)</h3><p class="src">3PRO TV · 반도체 삼국지 시리즈</p></div></a>
@@ -417,7 +460,7 @@ footer a:hover{color:var(--acc)}
     <a href="https://www.youtube.com/watch?v=L_qNmN7W9Hg" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/L_qNmN7W9Hg/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">압권</span><h3>"삼성전자는 '기회'를 잡을까?" (반도체 특집 2부)</h3><p class="src">3PRO TV</p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc);margin:2rem 0 1rem;"><span data-ko>삼프로TV 언더스탠딩</span><span data-en>3PRO TV Understanding</span><span data-cn>3PRO TV 理解</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>삼프로TV 언더스탠딩</span><span data-en>3PRO TV Understanding</span><span data-cn>3PRO TV 理解</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=Q6TMoAGXLcc" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/Q6TMoAGXLcc/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">언더스탠딩</span><h3>"GPU 26만장보다 이게 훨씬 중요합니다" (1부)</h3><p class="src">삼프로TV 언더스탠딩</p><p class="dt">2025.12.18</p></div></a>
     <a href="https://www.youtube.com/watch?v=MqC5lTdsnPQ" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/MqC5lTdsnPQ/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">언더스탠딩</span><h3>"한국형 AI 지금 안 하면 난리납니다" (2부)</h3><p class="src">삼프로TV 언더스탠딩</p><p class="dt">2025.12.18</p></div></a>
@@ -425,7 +468,7 @@ footer a:hover{color:var(--acc)}
     <a href="https://apps.3protv.com/episode/view/42059" target="_blank" class="mc fu"><span class="badge b-youtube">언더스탠딩</span><h3><span data-ko>삼프로TV 언더스탠딩 출연</span><span data-en>3PRO TV Understanding Appearance</span><span data-cn>3PRO TV 理解 出演</span></h3><p class="src">3PRO TV</p></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc);margin:2rem 0 1rem;"><span data-ko>과학을보다 · 영화를보다 (보다 채널)</span><span data-en>Seeing Science · Seeing Movies (BODA)</span><span data-cn>科学を見る · 电影を見る（BODA频道）</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>과학을보다 · 영화를보다 (보다 채널)</span><span data-en>Seeing Science · Seeing Movies (BODA)</span><span data-cn>科学を見る · 电影を見る（BODA频道）</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=15HfoOom0S4" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/15HfoOom0S4/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>EP.172 — "전 세계가 한국 반도체 기술에 난리난 이유"</h3><p class="src"><span data-ko>보다 채널 (MC 정영진) · 레귤러 패널</span><span data-en>BODA Channel (MC Jung Youngjin) · Regular Panel</span><span data-cn>BODA频道 · 固定嘉宾</span></p></div></a>
     <a href="https://www.youtube.com/watch?v=pvno8CVqcdk" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/pvno8CVqcdk/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">과학을보다</span><h3>"심상치 않은 한국 반도체 시장, 앞으로 어떻게 될까?"</h3><p class="src">보다 BODA</p><p class="dt">2026.07.03</p></div></a>
@@ -438,7 +481,7 @@ footer a:hover{color:var(--acc)}
     <a href="https://www.youtube.com/watch?v=ynIcH2jP7go" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ynIcH2jP7go/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">콜라보다</span><h3><span data-ko>"인류가 영원히 전쟁을 끝낼 수 없는 이유" (진격의 거인 최종 리뷰, 2부)</span><span data-en>"Why Humanity Can Never End War" (Attack on Titan Final Review)</span><span data-cn>"人类永远无法结束战争的原因"（进击的巨人最终评论）</span></h3><p class="src"><span data-ko>콜라보다 (곽민수 × 권석준)</span><span data-en>Collaboda (Kwak Minsu × S. J. Kwon)</span><span data-cn>Collaboda（郭民秀 × 权锡俊）</span></p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc);margin:2rem 0 1rem;"><span data-ko>SBS 교양이를 부탁해 (지식뉴스)</span><span data-en>SBS Knowledge News</span><span data-cn>SBS 知识新闻</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>SBS 교양이를 부탁해 (지식뉴스)</span><span data-en>SBS Knowledge News</span><span data-cn>SBS 知识新闻</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=WtRnV4r1fb8" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/WtRnV4r1fb8/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>[전격공개] 중국 AI 반도체 산업 탐방기 — "D램 절대 뺏기면 안 됩니다"</h3><p class="src">SBS 교양이를 부탁해</p><p class="dt">2026.07.09</p></div></a>
     <a href="https://www.youtube.com/watch?v=hub678mPgjY" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/hub678mPgjY/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>국내 최고 반도체 석학의 경고: "여기서 밀리면, 한국의 미래는 끝납니다"</h3><p class="src">SBS 교양이를 부탁해</p><p class="dt">2026.07.10</p></div></a>
@@ -449,19 +492,19 @@ footer a:hover{color:var(--acc)}
     <a href="https://www.youtube.com/shorts/C96dzkKqhcQ" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/C96dzkKqhcQ/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">교양이를 부탁해</span><h3>SBS 교양이를 부탁해 (Shorts)</h3><p class="src">SBS YouTube Shorts</p><p class="dt"><span data-ko>반도체 기술 대중화 출연</span><span data-en>Semiconductor technology popularization appearance</span><span data-cn>半导体技术科普出演</span></p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc);margin:2rem 0 1rem;"><span data-ko>정형돈의 제목없음TV</span><span data-en>Jung Hyung-don's Untitled TV</span><span data-cn>郑亨敦的无题TV</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>정형돈의 제목없음TV</span><span data-en>Jung Hyung-don's Untitled TV</span><span data-cn>郑亨敦的无题TV</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=4hqnMnj7ChY" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/4hqnMnj7ChY/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">정형돈TV</span><h3>"삼성·하이닉스만 보면 놓칩니다" — 반도체 전쟁과 ASML의 진짜 중요성 (통합본)</h3><p class="src">정형돈의 제목없음TV</p><p class="dt">2026.10.21</p></div></a>
     <a href="https://www.youtube.com/watch?v=hlXXO97_NsI" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/hlXXO97_NsI/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">정형돈TV</span><h3>"시그널 보고 빨리 던지세요" — 중국 반도체 위기상황과 AI 버블 (2부)</h3><p class="src">정형돈의 제목없음TV</p><p class="dt">2026.09.11</p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc);margin:2rem 0 1rem;"><span data-ko>강연 · 포럼</span><span data-en>Lectures &amp; Forums</span><span data-cn>讲座·论坛</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>강연 · 포럼</span><span data-en>Lectures &amp; Forums</span><span data-cn>讲座·论坛</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=dSnXNkrHDh0" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/dSnXNkrHDh0/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">최종현학술원</span><h3>[과학혁신 특별강연] 차세대 반도체 기술과 미래</h3><p class="src">최종현학술원 Chey Institute</p><p class="dt">2023.04</p></div></a>
     <a href="https://www.youtube.com/watch?v=EaFdThWZZ5Q" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/EaFdThWZZ5Q/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">SBS D FORUM</span><h3>[SBS × 그랜드 퀘스트] 세션6 — 옹스트롬 미터 시대 반도체 기술</h3><p class="src">SBS D FORUM</p><p class="dt">2025.06</p></div></a>
   </div>
 
-  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc);margin:2rem 0 1rem;"><span data-ko>기타 유튜브</span><span data-en>Other YouTube</span><span data-cn>其他YouTube</span></h4>
+  <h4 style="font-size:.95rem;font-weight:600;color:var(--acc-t);margin:2rem 0 1rem;"><span data-ko>기타 유튜브</span><span data-en>Other YouTube</span><span data-cn>其他YouTube</span></h4>
   <div class="mg">
     <a href="https://www.youtube.com/watch?v=519bRZn15ro" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/519bRZn15ro/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">Special</span><h3><span data-ko>"지구에 인간이 계속 살아야만 하는 이유" (베르나르 베르베르 × 권석준)</span><span data-en>"Why Humans Must Keep Living on Earth" (Bernard Werber × S. J. Kwon)</span><span data-cn>"人类必须继续生活在地球上的理由"（贝尔纳·韦伯 × 权锡俊）</span></h3><p class="src"><span data-ko>베르나르 베르베르 인터뷰</span><span data-en>Bernard Werber Interview</span><span data-cn>贝尔纳·韦伯访谈</span></p></div></a>
     <a href="https://www.youtube.com/watch?v=ndL7V4sgjJM" target="_blank" class="vc fu"><div class="th"><img src="https://img.youtube.com/vi/ndL7V4sgjJM/hqdefault.jpg" alt="" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div><div class="vb"><span class="badge b-youtube">YouTube</span><h3>"H200 노땡큐한 중국, 믿는 구석이 있습니다"</h3><p class="src">MBC 손에잡히는경제</p><p class="dt">2025.12.30</p></div></a>
@@ -794,6 +837,7 @@ footer a:hover{color:var(--acc)}
 </section>
 
 <footer>
+  <div class="fw">S. Joon <span>Kwon</span></div>
   <p>© 2026 Seokjoon Kwon (S. Joon Kwon), Ph.D. · 권석준 · 权锡俊</p>
   <p style="margin-top:.5rem"><a href="mailto:sjkwon@skku.edu">sjkwon@skku.edu</a> · Sungkyunkwan University</p>
 </footer>
