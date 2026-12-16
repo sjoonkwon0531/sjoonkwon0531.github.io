@@ -159,3 +159,21 @@ body.sub:not(.en) .bio p { word-break: keep-all; }
   .bio .bio-g { grid-template-columns: 1fr; }
   .bio img { max-width: 260px; }
 }
+
+/* ---------- subpages: dark theme over legacy components ---------- */
+body.sub {
+  --bg: #0B0C0E; --bg-dark: #111317; --bg-card: #15181D; --bg-card-dark: #1A1D22;
+  --txt: #ECE8E0; --txt2: #B9B6AF; --txt-l: #ECE8E0; --txt-m: #8E939A;
+  --navy: #ECE8E0; --acc: #C9A45C; --acc-l: #E0C17F; --acc-t: #D2AE68;
+  --bdr: rgba(255,255,255,.10); --bdr-d: rgba(255,255,255,.12);
+  --sh-s: 0 1px 3px rgba(0,0,0,.4); --sh-m: 0 8px 24px rgba(0,0,0,.45); --sh-l: 0 18px 48px rgba(0,0,0,.55);
+  background: var(--ink); color: var(--txt);
+}
+body.sub ::selection { background: var(--acc); color: #000; }
+body.sub section { border-top: 1px solid var(--line); }
+body.sub .alt-bg { background: var(--ink2); }
+body.sub .alt-bg .ti::before { border-color: var(--ink2); }
+body.sub .dark { background: var(--ink2); }
+body.sub .dark .st { color: var(--tx); }
+body.sub a { color: inherit; }
+body.sub .bio { background: var(--ink); }
