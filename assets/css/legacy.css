@@ -268,3 +268,17 @@ footer a:hover{color:var(--acc)}
 .tc-meta dd{margin:0;color:var(--txt2)}
 .tc-card ul{margin:.5rem 0 1.25rem 1.1rem;font-size:.86rem;color:var(--txt2);line-height:1.7}
 .tc-card h4{font-size:.92rem;font-weight:600;margin-top:1rem}
+
+.nv-cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin:1.5rem 0 2.5rem}
+.nv-btn{display:inline-block;background:#03c75a;color:#fff;font-weight:700;font-size:.92rem;padding:.7rem 1.3rem;border-radius:100px;text-decoration:none;transition:opacity .2s}
+.nv-btn:hover{opacity:.88}
+.nv-meta{font-size:.82rem;color:var(--txt-m)}
+.nv-series{background:var(--bg-card);border:1px solid var(--bdr);border-radius:var(--rl);padding:1.6rem 1.8rem;box-shadow:var(--sh-s);margin-bottom:1.25rem}
+.nv-series h3{font-size:1.05rem;font-weight:700;margin:0 0 .9rem}
+.nv-series h3 small{font-size:.78rem;font-weight:500;color:var(--txt-m)}
+.nv-list{list-style:none;margin:0;padding:0}
+.nv-list li{border-top:1px solid var(--bdr)}
+.nv-list a{display:grid;grid-template-columns:6.5rem 1fr;gap:1rem;padding:.55rem 0;text-decoration:none;color:var(--txt2);font-size:.86rem;line-height:1.5}
+.nv-list a:hover .nv-t{color:var(--txt);text-decoration:underline}
+.nv-d{color:var(--txt-m);font-variant-numeric:tabular-nums}
+@media(max-width:640px){.nv-list a{grid-template-columns:1fr;gap:.1rem}}
