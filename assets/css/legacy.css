@@ -139,6 +139,14 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 .gc h3{font-size:.9rem;font-weight:600;margin-bottom:.5rem;color:var(--txt-l)}
 .gc p{font-size:.78rem;color:rgba(255,255,255,.5);line-height:1.6}
 .gc .yr{font-family:var(--fm);font-size:.7rem;color:var(--acc-l);margin-top:.5rem}
+.gc-link{margin-top:.5rem}.gc-link a{font-size:.72rem;color:var(--acc-l);text-decoration:none;border-bottom:1px solid rgba(217,164,65,.35)}.gc-link a:hover{border-bottom-color:var(--acc-l)}
+.pf-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--bdr)}
+.pf-list li{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--bdr)}
+.pf-d{font-family:var(--fm);font-size:.75rem;color:var(--txt-m);padding-top:.15rem}
+.pf-list a{font-size:.9rem;font-weight:600;color:var(--txt);text-decoration:none;line-height:1.5}
+.pf-list a:hover{color:var(--acc-t)}
+.pf-list small{display:block;font-size:.8rem;color:var(--txt2);margin-top:.25rem;line-height:1.5}
+@media(max-width:640px){.pf-list li{grid-template-columns:1fr;gap:.25rem}}
 
 /* === MEDIA GRID === */
 .mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.25rem}
