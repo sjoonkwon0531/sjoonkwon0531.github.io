@@ -282,3 +282,8 @@ footer a:hover{color:var(--acc)}
 .nv-list a:hover .nv-t{color:var(--txt);text-decoration:underline}
 .nv-d{color:var(--txt-m);font-variant-numeric:tabular-nums}
 @media(max-width:640px){.nv-list a{grid-template-columns:1fr;gap:.1rem}}
+.bn-btn{background:#00a495}
+.bn-m{display:inline-block;margin-left:.45rem;font-size:.68rem;font-weight:600;color:#00a495;border:1px solid #00a495;border-radius:100px;padding:0 .45rem;vertical-align:1px}
+.bn-desc{font-size:.84rem;color:var(--txt-m);margin:-.4rem 0 .9rem;line-height:1.6}
+.bn-lk{float:right;font-size:.78rem;font-weight:500;color:var(--txt-m);text-decoration:none}
+.bn-lk:hover{text-decoration:underline}
