@@ -298,3 +298,4 @@ footer a:hover{color:var(--acc)}
 .bn-desc{font-size:.84rem;color:var(--txt-m);margin:-.4rem 0 .9rem;line-height:1.6}
 .bn-lk{float:right;font-size:.78rem;font-weight:500;color:var(--txt-m);text-decoration:none}
 .bn-lk:hover{text-decoration:underline}
+.mc-nolink{cursor:default}.mc-nolink:hover{transform:none;box-shadow:var(--sh-s);border-color:var(--bdr)}
