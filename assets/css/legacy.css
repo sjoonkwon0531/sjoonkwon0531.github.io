@@ -126,6 +126,9 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 .cc h3{font-size:.95rem;font-weight:600;margin-bottom:.5rem;line-height:1.5}
 .cc p{font-size:.82rem;color:var(--txt2);line-height:1.6}
 .cc-meta{font-size:.72rem;color:var(--txt-m);margin-top:.75rem}
+.cc-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin-top:.75rem}
+.cc-links a{font-size:.75rem;font-weight:600;color:var(--acc-t);text-decoration:none;border-bottom:1px solid rgba(217,164,65,.4)}
+.cc-links a:hover{border-bottom-color:var(--acc)}
 .cc-flag{position:absolute;top:1.5rem;right:1.5rem;font-size:1.2rem}
 
 /* === GOV GRID === */
